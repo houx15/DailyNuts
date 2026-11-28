@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-28",
+  "items": [
+    {
+      "id": 2724302236,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+      "title": "deepseek-ai/deepseek-harness: v0.2.3-alpha.3",
+      "published_at": "2026-11-28T12:36:49+00:00",
+      "original_language": "en",
+      "summary_en": "[中文](#cn-v0.2.3-alpha.3) | [English](#en-v0.2.3-alpha.3)\n\n<h3 id=\"cn-v0.2.3-alpha.3\">新增功能</h3>\n\n- 添加语音输入 DeepSeek 云端识别能力。 @LegGasai\n- 添加语音朗读插件（实验性），可用 DeepSeek 语音合成朗读已完成的助手回复。 @LegGasai\n- 添加 Office 桌面原生预览插件（实验性），可在侧栏或浮窗中预览文档、缩放和选取内容，也可全屏放映幻灯片。 @yudshj\n- 添加 IM 即时通讯插件（实验性），可在群聊和私聊中向智能体发起任务并接收回复。 @shig",
+      "summary_zh": "[中文](#cn-v0.2.3-alpha.3) | [English](#en-v0.2.3-alpha.3)\n\n<h3 id=\"cn-v0.2.3-alpha.3\">新增功能</h3>\n\n- 添加语音输入 DeepSeek 云端识别能力。 @LegGasai\n- 添加语音朗读插件（实验性），可用 DeepSeek 语音合成朗读已完成的助手回复。 @LegGasai\n- 添加 Office 桌面原生预览插件（实验性），可在侧栏或浮窗中预览文档、缩放和选取内容，也可全屏放映幻灯片。 @yudshj\n- 添加 IM 即时通讯插件（实验性），可在群聊和私聊中向智能体发起任务并接收回复。 @shig",
+      "source": "deepseek_github",
+      "title_en": "deepseek-ai/deepseek-harness: v0.2.3-alpha.3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3436705993,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "title": "QwenLM/qwen-code: Release v0.29.0",
+      "published_at": "2026-11-28T10:00:05+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Hosted Harness now recovers interrupted Turns after Broker failover, resuming the original Turn once its result and checkpoint are verified. ([#18455](https://github.com/QwenLM/qwen-code/pull/18455), [#18463](https://github.com/QwenLM/qwen-code/pull/1",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Hosted Harness now recovers interrupted Turns after Broker failover, resuming the original Turn once its result and checkpoint are verified. ([#18455](https://github.com/QwenLM/qwen-code/pull/18455), [#18463](https://github.com/QwenLM/qwen-code/pull/1",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 49010209,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0-preview.0",
+      "title": "QwenLM/qwen-code: Release v0.29.0-preview.0",
+      "published_at": "2026-11-28T08:41:58+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.0-preview.0 -->\n\n## What's Changed\n* fix(managed-agent): Restore Action parking across Harness replacement by @doudouOUC in https://github.com/QwenLM/qwen-code/pull/18453\n* feat(kubernetes): Enable a two-member ",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.0-preview.0 -->\n\n## What's Changed\n* fix(managed-agent): Restore Action parking across Harness replacement by @doudouOUC in https://github.com/QwenLM/qwen-code/pull/18453\n* feat(kubernetes): Enable a two-member ",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.0-preview.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 4056000929,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.40",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.40",
+      "published_at": "2026-11-28T10:41:24+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.28.7\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.28.7\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.40",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 4238218430,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.0",
+      "title": "QwenLM/qwen-code: Qwen Code Desktop v0.29.0",
+      "published_at": "2026-11-28T11:24:42+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at e67a8f7b94b64da65c7a81b3d55d1962a2e91a86 -->\n\n## What's Changed\n* test(channels): correct two DingTalk witness descriptions that read against the code by @wenshao in https://github.com/QwenLM/qwen-code/pull/18046\n* docs(serve",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at e67a8f7b94b64da65c7a81b3d55d1962a2e91a86 -->\n\n## What's Changed\n* test(channels): correct two DingTalk witness descriptions that read against the code by @wenshao in https://github.com/QwenLM/qwen-code/pull/18046\n* docs(serve",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Desktop v0.29.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
