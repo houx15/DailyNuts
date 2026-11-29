@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "id": 1302367489,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0-nightly.20261128.c66e3b5a",
+      "title": "QwenLM/qwen-code: Release v0.29.0-nightly.20261128.c66e3b5a",
+      "published_at": "2026-11-28T22:46:54+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.0-nightly.20261128.c66e3b5a -->\n\n## What's Changed\n* fix(managed-agent): Restore Action parking across Harness replacement by @doudouOUC in https://github.com/QwenLM/qwen-code/pull/18453\n* feat(kubernetes): Enab",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.0-nightly.20261128.c66e3b5a -->\n\n## What's Changed\n* fix(managed-agent): Restore Action parking across Harness replacement by @doudouOUC in https://github.com/QwenLM/qwen-code/pull/18453\n* feat(kubernetes): Enab",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.0-nightly.20261128.c66e3b5a",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
