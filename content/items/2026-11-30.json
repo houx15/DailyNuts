@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": 128455701,
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "published_at": "2026-11-30T19:25:53",
+      "original_language": "en",
+      "summary_en": "Climate & Sustainability",
+      "summary_zh": "Climate & Sustainability",
+      "source": "google_research",
+      "title_en": "Bringing climate risk into focus with GenFocal",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 3828308270,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+      "title": "QwenLM/qwen-code: Release v0.29.1",
+      "published_at": "2026-11-29T17:43:37+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Hosted Harness can now claim released Sessions over a work poll instead of round-robin placement, with hardened polling and an opt-in setting off by default. ([#18592](https://github.com/QwenLM/qwen-code/pull/18592), [#18624](https://github.com/QwenLM",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Hosted Harness can now claim released Sessions over a work poll instead of round-robin placement, with hardened polling and an opt-in setting off by default. ([#18592](https://github.com/QwenLM/qwen-code/pull/18592), [#18624](https://github.com/QwenLM",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1996120031,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0-nightly.20261129.d038c00f",
+      "title": "QwenLM/qwen-code: Release v0.29.0-nightly.20261129.d038c00f",
+      "published_at": "2026-11-29T22:46:19+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.0-nightly.20261129.d038c00f -->\n\n## What's Changed\n* docs(design): mark verify-pr adversarial & guard gates merged (#18549) and align zh-CN wording by @wenshao in https://github.com/QwenLM/qwen-code/pull/18591\n*",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.0-nightly.20261129.d038c00f -->\n\n## What's Changed\n* docs(design): mark verify-pr adversarial & guard gates merged (#18549) and align zh-CN wording by @wenshao in https://github.com/QwenLM/qwen-code/pull/18591\n*",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.0-nightly.20261129.d038c00f",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 961816342,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.41",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.41",
+      "published_at": "2026-11-29T19:14:12+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.41",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 11748762,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.1",
+      "title": "QwenLM/qwen-code: Qwen Code Desktop v0.29.1",
+      "published_at": "2026-11-29T18:57:14+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at 07d45cb769f552e7ed338208aa10860d8a7b65d2 -->\n\n## What's Changed\n* docs(design): mark verify-pr adversarial & guard gates merged (#18549) and align zh-CN wording by @wenshao in https://github.com/QwenLM/qwen-code/pull/18591\n* ",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at 07d45cb769f552e7ed338208aa10860d8a7b65d2 -->\n\n## What's Changed\n* docs(design): mark verify-pr adversarial & guard gates merged (#18549) and align zh-CN wording by @wenshao in https://github.com/QwenLM/qwen-code/pull/18591\n* ",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Desktop v0.29.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2616048168,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.9.0-canary.20261130020220-c90910b",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.9.0-canary.20261130020220-c90910b",
+      "published_at": "2026-11-30T02:25:43+00:00",
+      "original_language": "en",
+      "summary_en": "## What's Changed\n* fix(desktop): declare macOS local network usage description by @kimi-agent-bot in https://github.com/MoonshotAI/kimi-code/pull/5685\n* feat(desktop): add wait_for toggle to Lab experimental settings by @wbxl2000 in https://github.com/MoonshotAI/kimi-code/pull/5708\n\n\n**Full Changel",
+      "summary_zh": "## What's Changed\n* fix(desktop): declare macOS local network usage description by @kimi-agent-bot in https://github.com/MoonshotAI/kimi-code/pull/5685\n* feat(desktop): add wait_for toggle to Lab experimental settings by @wbxl2000 in https://github.com/MoonshotAI/kimi-code/pull/5708\n\n\n**Full Changel",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.9.0-canary.20261130020220-c90910b",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
