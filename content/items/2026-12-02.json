@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": 3076222052,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
+      "title": "QwenLM/qwen-code: Release v0.29.2",
+      "published_at": "2026-12-02T00:53:22+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- New read-only API GET /v1/agents/sessions/{sessionId}/skills returns ordered names and descriptions of user-invocable Session Skills. ([#18674](https://github.com/QwenLM/qwen-code/pull/18674))\n- Web Shell Settings → Models now supports per-model think",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- New read-only API GET /v1/agents/sessions/{sessionId}/skills returns ordered names and descriptions of user-invocable Session Skills. ([#18674](https://github.com/QwenLM/qwen-code/pull/18674))\n- Web Shell Settings → Models now supports per-model think",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.2",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3159701753,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-preview.0",
+      "title": "QwenLM/qwen-code: Release v0.29.2-preview.0",
+      "published_at": "2026-12-01T18:59:59+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.2-preview.0 -->\n\n## What's Changed\n* fix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in https://github.com/QwenLM/qwen-code/pull/18678\n* feat(",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.2-preview.0 -->\n\n## What's Changed\n* fix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in https://github.com/QwenLM/qwen-code/pull/18678\n* feat(",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.2-preview.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 503808907,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1-nightly.20261201.f074366e",
+      "title": "QwenLM/qwen-code: Release v0.29.1-nightly.20261201.f074366e",
+      "published_at": "2026-12-01T22:52:01+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.1-nightly.20261201.f074366e -->\n\n## What's Changed\n* fix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in https://github.com/QwenLM/qwen-code/pu",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.1-nightly.20261201.f074366e -->\n\n## What's Changed\n* fix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in https://github.com/QwenLM/qwen-code/pu",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.1-nightly.20261201.f074366e",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 659887151,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1-nightly.20261201.1948bd1f",
+      "title": "QwenLM/qwen-code: Release v0.29.1-nightly.20261201.1948bd1f",
+      "published_at": "2026-12-01T05:49:48+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.1-nightly.20261201.1948bd1f -->\n\n## What's Changed\n* fix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in https://github.com/QwenLM/qwen-code/pu",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.1-nightly.20261201.1948bd1f -->\n\n## What's Changed\n* fix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in https://github.com/QwenLM/qwen-code/pu",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.1-nightly.20261201.1948bd1f",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3106933606,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0-canary.20261202032409-075e848",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261202032409-075e848",
+      "published_at": "2026-12-02T03:43:53+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.6.0；来源：main @ 075e84837caa06525106b2ee91a48f25619baad3。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261202032409-075e848/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.6.0；来源：main @ 075e84837caa06525106b2ee91a48f25619baad3。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261202032409-075e848/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261202032409-075e848",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2263385370,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0-canary.20261201060517-1f5ed30",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261201060517-1f5ed30",
+      "published_at": "2026-12-01T06:24:13+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.6.0；来源：main @ 1f5ed305582cac356ccc514235c730f64c292aaf。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261201060517-1f5ed30/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.6.0；来源：main @ 1f5ed305582cac356ccc514235c730f64c292aaf。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261201060517-1f5ed30/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261201060517-1f5ed30",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3880403159,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.9.0-canary.20261202020306-8bf8ba3",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.9.0-canary.20261202020306-8bf8ba3",
+      "published_at": "2026-12-02T02:24:45+00:00",
+      "original_language": "en",
+      "summary_en": "## What's Changed\n* test(e2e): wait for server receipt in steerQueued by @liruifengv in https://github.com/MoonshotAI/kimi-code/pull/5765\n* fix(app-core): deliver ui_preferences events to the client by @wbxl2000 in https://github.com/MoonshotAI/kimi-code/pull/5767\n* fix(desktop): open pull request l",
+      "summary_zh": "## What's Changed\n* test(e2e): wait for server receipt in steerQueued by @liruifengv in https://github.com/MoonshotAI/kimi-code/pull/5765\n* fix(app-core): deliver ui_preferences events to the client by @wbxl2000 in https://github.com/MoonshotAI/kimi-code/pull/5767\n* fix(desktop): open pull request l",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.9.0-canary.20261202020306-8bf8ba3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1017500020,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.9.0-canary.20261201075753-fae5dad",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.9.0-canary.20261201075753-fae5dad",
+      "published_at": "2026-12-01T08:13:41+00:00",
+      "original_language": "en",
+      "summary_en": "## What's Changed\n* fix(agent-core-v2): add FetchURL timeout and guard direct HTTPS connections by @sailist in https://github.com/MoonshotAI/kimi-code/pull/5651\n* fix(core): treat missing uploaded files as failed during media recovery by @pvzheroes125 in https://github.com/MoonshotAI/kimi-code/pull/",
+      "summary_zh": "## What's Changed\n* fix(agent-core-v2): add FetchURL timeout and guard direct HTTPS connections by @sailist in https://github.com/MoonshotAI/kimi-code/pull/5651\n* fix(core): treat missing uploaded files as failed during media recovery by @pvzheroes125 in https://github.com/MoonshotAI/kimi-code/pull/",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.9.0-canary.20261201075753-fae5dad",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
