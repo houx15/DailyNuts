@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "id": 2104333295,
+      "url": "http://arxiv.org/abs/2612.04357v1",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "published_at": "2026-12-02T18:59:45+00:00",
+      "original_language": "en",
+      "summary_en": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute",
+      "summary_zh": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute",
+      "source": "arxiv_cs_cl",
+      "title_en": "Grounded Policy Learning for Computer Use Agents",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3561668595,
+      "url": "http://arxiv.org/abs/2612.04353v1",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "published_at": "2026-12-02T18:59:21+00:00",
+      "original_language": "en",
+      "summary_en": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast a",
+      "summary_zh": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast a",
+      "source": "arxiv_cs_cl",
+      "title_en": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3566882986,
+      "url": "http://arxiv.org/abs/2612.04348v1",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "published_at": "2026-12-02T18:59:02+00:00",
+      "original_language": "en",
+      "summary_en": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forec",
+      "summary_zh": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forec",
+      "source": "arxiv_cs_cl",
+      "title_en": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1701236806,
+      "url": "http://arxiv.org/abs/2612.04338v1",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "published_at": "2026-12-02T18:55:16+00:00",
+      "original_language": "en",
+      "summary_en": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether a",
+      "summary_zh": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether a",
+      "source": "arxiv_cs_cl",
+      "title_en": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2867420001,
+      "url": "http://arxiv.org/abs/2612.04336v1",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "published_at": "2026-12-02T18:54:53+00:00",
+      "original_language": "en",
+      "summary_en": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends ",
+      "summary_zh": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends ",
+      "source": "arxiv_cs_cl",
+      "title_en": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 51865010,
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+      "published_at": "2026-12-02T00:00:00",
+      "original_language": "en",
+      "summary_en": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+      "summary_zh": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+      "source": "anthropic_research",
+      "title_en": "Wellbeing and AI use: A study of 2,000 Claude users",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 2088494492,
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "published_at": "2026-12-02T00:00:00",
+      "original_language": "en",
+      "summary_en": "Joint statement on transition to post-quantum cryptography",
+      "summary_zh": "Joint statement on transition to post-quantum cryptography",
+      "source": "anthropic_news",
+      "title_en": "Joint statement on transition to post-quantum cryptography",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 313259755,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
+      "title": "QwenLM/qwen-code: Release v0.29.3",
+      "published_at": "2026-12-03T04:05:06+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Web Shell streaming status line adds an estimate tooltip, clickable stop button, clearer Esc cancel hints, and localized elapsed time in all four locales. ([#18703](https://github.com/QwenLM/qwen-code/pull/18703))\n- Web Shell fills Chinese localizatio",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Web Shell streaming status line adds an estimate tooltip, clickable stop button, clearer Esc cancel hints, and localized elapsed time in all four locales. ([#18703](https://github.com/QwenLM/qwen-code/pull/18703))\n- Web Shell fills Chinese localizatio",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 85525844,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-nightly.20261202.6a8017e8",
+      "title": "QwenLM/qwen-code: Release v0.29.2-nightly.20261202.6a8017e8",
+      "published_at": "2026-12-02T23:00:07+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.2-nightly.20261202.6a8017e8 -->\n\n## What's Changed\n* ci(verify): finish the cancel with force-cancel, and close the receipt it orphans by @wenshao in https://github.com/QwenLM/qwen-code/pull/18716\n* feat(managed",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.2-nightly.20261202.6a8017e8 -->\n\n## What's Changed\n* ci(verify): finish the cancel with force-cancel, and close the receipt it orphans by @wenshao in https://github.com/QwenLM/qwen-code/pull/18716\n* feat(managed",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.2-nightly.20261202.6a8017e8",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2459839766,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.43",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.43",
+      "published_at": "2026-12-02T08:13:35+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.2\n\nSource: latest stable CLI from npm\n\n---\n\nSee commit history for changes.",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.2\n\nSource: latest stable CLI from npm\n\n---\n\nSee commit history for changes.",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.43",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1135651194,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0-canary.20261203074616-7b9763a",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203074616-7b9763a",
+      "published_at": "2026-12-03T08:06:53+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.6.0；来源：release/2026-12-03 @ 7b9763ad7b08188341af00e651e068ed706694f4。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203074616-7b9763a/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.6.0；来源：release/2026-12-03 @ 7b9763ad7b08188341af00e651e068ed706694f4。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203074616-7b9763a/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203074616-7b9763a",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3071698235,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0-canary.20261203073138-3ac2bc9",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203073138-3ac2bc9",
+      "published_at": "2026-12-03T07:51:02+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.6.0；来源：release/2026-12-03 @ 3ac2bc99f7e6a6c3aefe48e1549304578056f2b5。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203073138-3ac2bc9/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.6.0；来源：release/2026-12-03 @ 3ac2bc99f7e6a6c3aefe48e1549304578056f2b5。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203073138-3ac2bc9/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203073138-3ac2bc9",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2213223850,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0-canary.20261203052423-d63bb98",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203052423-d63bb98",
+      "published_at": "2026-12-03T05:44:16+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.6.0；来源：release/2026-12-03 @ d63bb981d8ea14f56d976912dabc572721d59043。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203052423-d63bb98/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.6.0；来源：release/2026-12-03 @ d63bb981d8ea14f56d976912dabc572721d59043。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203052423-d63bb98/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203052423-d63bb98",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3415419998,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0-canary.20261203040230-3afd496",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203040230-3afd496",
+      "published_at": "2026-12-03T04:20:29+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.6.0；来源：release/2026-12-03 @ 3afd4968fe1dd4d32a3a8b4b86f90f2c988d90b4。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203040230-3afd496/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.6.0；来源：release/2026-12-03 @ 3afd4968fe1dd4d32a3a8b4b86f90f2c988d90b4。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203040230-3afd496/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203040230-3afd496",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2650402335,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0-canary.20261203040104-7daab30",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203040104-7daab30",
+      "published_at": "2026-12-03T04:21:27+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.6.0；来源：release/2026-12-03 @ 7daab30715c0237ffa7562a79030336422cbcb20。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203040104-7daab30/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.6.0；来源：release/2026-12-03 @ 7daab30715c0237ffa7562a79030336422cbcb20。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203040104-7daab30/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203040104-7daab30",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
