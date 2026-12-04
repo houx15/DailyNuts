@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "id": 3248228737,
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "published_at": "2026-12-04T16:05:12",
+      "original_language": "en",
+      "summary_en": "General Science",
+      "summary_zh": "General Science",
+      "source": "google_research",
+      "title_en": "Commitment tuning: Training reasoning models without annotated rationales",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 2642711155,
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "published_at": "2026-12-03T17:11:00",
+      "original_language": "en",
+      "summary_en": "Generative AI",
+      "summary_zh": "Generative AI",
+      "source": "google_research",
+      "title_en": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 431165477,
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "title": "Agentic Geometric Perception",
+      "published_at": "2026-12-03T18:59:57+00:00",
+      "original_language": "en",
+      "summary_en": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ",
+      "summary_zh": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ",
+      "source": "arxiv_cs_cl",
+      "title_en": "Agentic Geometric Perception",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3670527266,
+      "url": "http://arxiv.org/abs/2612.06318v1",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "published_at": "2026-12-03T18:59:52+00:00",
+      "original_language": "en",
+      "summary_en": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level",
+      "summary_zh": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level",
+      "source": "arxiv_cs_cl",
+      "title_en": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3580564495,
+      "url": "http://arxiv.org/abs/2612.06311v1",
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "published_at": "2026-12-03T18:59:22+00:00",
+      "original_language": "en",
+      "summary_en": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere ap",
+      "summary_zh": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere ap",
+      "source": "arxiv_cs_cl",
+      "title_en": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3751951863,
+      "url": "http://arxiv.org/abs/2612.06293v1",
+      "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+      "published_at": "2026-12-03T18:56:49+00:00",
+      "original_language": "en",
+      "summary_en": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the obj",
+      "summary_zh": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the obj",
+      "source": "arxiv_cs_cl",
+      "title_en": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2115161100,
+      "url": "http://arxiv.org/abs/2612.06289v1",
+      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+      "published_at": "2026-12-03T18:55:48+00:00",
+      "original_language": "en",
+      "summary_en": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during p",
+      "summary_zh": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during p",
+      "source": "arxiv_cs_cl",
+      "title_en": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3342027851,
+      "url": "https://www.anthropic.com/research/2026-midterms",
+      "title": "Looking back on the 2026 midterms",
+      "published_at": "2026-12-03T00:00:00",
+      "original_language": "en",
+      "summary_en": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "summary_zh": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "source": "anthropic_research",
+      "title_en": "Looking back on the 2026 midterms",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 1036951217,
+      "url": "https://podcasters.spotify.com/pod/show/firstmark/episodes/Googles-Comeback--US-vs-China--What-Happens-Next-in-AI--Nathan-Lambert-e3tfd5p",
+      "title": "Google's Comeback, US vs China & What Happens Next in AI | Nathan Lambert",
+      "published_at": "2026-12-03T12:30:01",
+      "original_language": "en",
+      "summary_en": "<p>Google is back with Gemini Neon, Anthropic is pacing the frontier, and Silicon Valley is debating an imminent AI singularity—yet Nathan Lambert argues we aren’t heading for a hard takeoff. In this episode of The MAD Podcast, Matt Turck sits down with Nathan Lambert—Co-founder and Executive Direct",
+      "summary_zh": "<p>Google is back with Gemini Neon, Anthropic is pacing the frontier, and Silicon Valley is debating an imminent AI singularity—yet Nathan Lambert argues we aren’t heading for a hard takeoff. In this episode of The MAD Podcast, Matt Turck sits down with Nathan Lambert—Co-founder and Executive Direct",
+      "source": "mad_podcast",
+      "title_en": "Google's Comeback, US vs China & What Happens Next in AI | Nathan Lambert",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 735157266,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4",
+      "title": "QwenLM/qwen-code: Release v0.29.4",
+      "published_at": "2026-12-04T01:10:38+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Managed Agent internal listener supports native TLS and optional mutual TLS via named SSL bundles, with in-place certificate rotation and fail-closed validation. ([#19009](https://github.com/QwenLM/qwen-code/pull/19009))\n- Web Shell adds opt-in task s",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Managed Agent internal listener supports native TLS and optional mutual TLS via named SSL bundles, with in-place certificate rotation and fail-closed validation. ([#19009](https://github.com/QwenLM/qwen-code/pull/19009))\n- Web Shell adds opt-in task s",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.4",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 939332672,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4-nightly.20261204.dc0f3308",
+      "title": "QwenLM/qwen-code: Release v0.29.4-nightly.20261204.dc0f3308",
+      "published_at": "2026-12-04T08:51:13+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.4-nightly.20261204.dc0f3308 -->\n\n## What's Changed\n* docs(design): mark Rust session scanner design as implemented by @wenshao in https://github.com/QwenLM/qwen-code/pull/19117\n* fix(managed-agent): stop activat",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.4-nightly.20261204.dc0f3308 -->\n\n## What's Changed\n* docs(design): mark Rust session scanner design as implemented by @wenshao in https://github.com/QwenLM/qwen-code/pull/19117\n* fix(managed-agent): stop activat",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.4-nightly.20261204.dc0f3308",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1168953448,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.45",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.45",
+      "published_at": "2026-12-04T02:19:42+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.4\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI `0.29.3`, built from the `v0.29.3` source tag.\n\nThe package was published to [npm](https://www.npmjs.com/package/@qw",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.4\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI `0.29.3`, built from the `v0.29.3` source tag.\n\nThe package was published to [npm](https://www.npmjs.com/package/@qw",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.45",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1009087907,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.44",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.44",
+      "published_at": "2026-12-03T12:36:39+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI `0.29.3`, built from the `v0.29.3` source tag.\n\nThe package was published to [npm](https://www.npmjs.com/package/@qwen-code/sdk/v/0.1.44) by the [original release run](https://github.com/QwenLM/qwen-code/actions/runs/47032562401). This GitHub rele",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI `0.29.3`, built from the `v0.29.3` source tag.\n\nThe package was published to [npm](https://www.npmjs.com/package/@qwen-code/sdk/v/0.1.44) by the [original release run](https://github.com/QwenLM/qwen-code/actions/runs/47032562401). This GitHub rele",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.44",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2817323615,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.1-canary.20261204032434-3f47582",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.1-canary.20261204032434-3f47582",
+      "published_at": "2026-12-04T03:47:29+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.6.1；来源：main @ 3f4758245b84bb5cc7a2feaf15e269856a449cc6。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.1-canary.20261204032434-3f47582/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.6.1；来源：main @ 3f4758245b84bb5cc7a2feaf15e269856a449cc6。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.1-canary.20261204032434-3f47582/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.1-canary.20261204032434-3f47582",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2909439780,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0",
+      "published_at": "2026-12-03T12:33:18+00:00",
+      "original_language": "en",
+      "summary_en": "## 1.6.0\n\n### Minor Changes\n\n- [#5723](https://github.com/MoonshotAI/kimi-code/pull/5723) [`5421e73`](https://github.com/MoonshotAI/kimi-code/commit/5421e73f1ff7f8431662428d1eec58a5d41e55cd) Thanks [@kimi-agent-bot](https://github.com/kimi-agent-bot)! - Type / after a space or newline inside a draft",
+      "summary_zh": "## 1.6.0\n\n### Minor Changes\n\n- [#5723](https://github.com/MoonshotAI/kimi-code/pull/5723) [`5421e73`](https://github.com/MoonshotAI/kimi-code/commit/5421e73f1ff7f8431662428d1eec58a5d41e55cd) Thanks [@kimi-agent-bot](https://github.com/kimi-agent-bot)! - Type / after a space or newline inside a draft",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2680778154,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.9.0",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.9.0",
+      "published_at": "2026-12-03T12:15:41+00:00",
+      "original_language": "en",
+      "summary_en": "### Minor Changes\n\n- [#5562](https://github.com/MoonshotAI/kimi-code/pull/5562) [`f3beb18`](https://github.com/MoonshotAI/kimi-code/commit/f3beb188c18664088d223e33b1d5c13e48954546) Thanks [@Grapedge](https://github.com/Grapedge)! - Add the `/workspace` slash command to switch between personal and bu",
+      "summary_zh": "### Minor Changes\n\n- [#5562](https://github.com/MoonshotAI/kimi-code/pull/5562) [`f3beb18`](https://github.com/MoonshotAI/kimi-code/commit/f3beb188c18664088d223e33b1d5c13e48954546) Thanks [@Grapedge](https://github.com/Grapedge)! - Add the `/workspace` slash command to switch between personal and bu",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.9.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3219786768,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0-canary.20261203115636-914549f",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203115636-914549f",
+      "published_at": "2026-12-03T12:16:11+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.6.0；来源：release/2026-12-03 @ 914549ff404ade6c8ff5d55ad23c8d9c4fbf3e58。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203115636-914549f/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.6.0；来源：release/2026-12-03 @ 914549ff404ade6c8ff5d55ad23c8d9c4fbf3e58。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203115636-914549f/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203115636-914549f",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 4714637,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0-canary.20261203115358-2fff701",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203115358-2fff701",
+      "published_at": "2026-12-03T12:11:38+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.6.0；来源：release/2026-12-03 @ 2fff7019b8739e123817e2f9e1588a4783334471。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203115358-2fff701/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.6.0；来源：release/2026-12-03 @ 2fff7019b8739e123817e2f9e1588a4783334471。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0-canary.20261203115358-2fff701/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.6.0-canary.20261203115358-2fff701",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 718524069,
+      "url": "https://github.com/MoonshotAI/kha/releases/tag/v0.6.0",
+      "title": "MoonshotAI/kha: v0.6.0",
+      "published_at": "2026-12-03T05:47:21+00:00",
+      "original_language": "en",
+      "summary_en": "## KHA v0.6.0\n\nGo SDK and CLI for Kimi Hosted Agents.\n\n### What changed\n\nThis release adds project Webhooks with signature verification, the `agent_toolset_20261101` built-in toolset, Skill delivery and protocol negotiation for self-hosted workers, and `X-Language` localization for Plugin and Skill ",
+      "summary_zh": "## KHA v0.6.0\n\nGo SDK and CLI for Kimi Hosted Agents.\n\n### What changed\n\nThis release adds project Webhooks with signature verification, the `agent_toolset_20261101` built-in toolset, Skill delivery and protocol negotiation for self-hosted workers, and `X-Language` localization for Plugin and Skill ",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kha: v0.6.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}

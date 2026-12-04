@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-04",
+  "headline_en": "19 items collected today",
+  "lede_en": "19 items collected today.",
+  "sections_en": [],
+  "top_picks": [
+    3248228737,
+    2642711155,
+    431165477
+  ],
+  "item_count": 19,
+  "source_breakdown": {
+    "google_research": 2,
+    "arxiv_cs_cl": 5,
+    "anthropic_research": 1,
+    "mad_podcast": 1,
+    "qwen_github": 4,
+    "moonshot_github": 6
+  },
+  "generated_at": "2026-12-04T16:37:40.318270Z",
+  "headline_zh": "今日共采集 19 项内容",
+  "lede_zh": "今日共采集 19 项内容。",
+  "sections_zh": []
+}
