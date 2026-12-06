@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "id": 4211428072,
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "published_at": "2026-12-05T00:00:00",
+      "original_language": "en",
+      "summary_en": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "summary_zh": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "source": "anthropic_news",
+      "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 1767819736,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "title": "QwenLM/qwen-code: Release v0.29.5",
+      "published_at": "2026-12-06T15:11:43+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Session-scoped JavaScript REPL Tool Mode shares one QuickJS runtime across calls in the same live session. ([#18997](https://github.com/QwenLM/qwen-code/pull/18997))\n- Opt-in confined Shell profile for Hosted Agent Sessions isolates commands with read",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Session-scoped JavaScript REPL Tool Mode shares one QuickJS runtime across calls in the same live session. ([#18997](https://github.com/QwenLM/qwen-code/pull/18997))\n- Opt-in confined Shell profile for Hosted Agent Sessions isolates commands with read",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.5",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1253886686,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4-nightly.20261206.4ef193f0",
+      "title": "QwenLM/qwen-code: Release v0.29.4-nightly.20261206.4ef193f0",
+      "published_at": "2026-12-06T07:27:45+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.4-nightly.20261206.4ef193f0 -->\n\n## What's Changed\n* docs(design): mark Rust session scanner design as implemented by @wenshao in https://github.com/QwenLM/qwen-code/pull/19117\n* fix(managed-agent): stop activat",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.4-nightly.20261206.4ef193f0 -->\n\n## What's Changed\n* docs(design): mark Rust session scanner design as implemented by @wenshao in https://github.com/QwenLM/qwen-code/pull/19117\n* fix(managed-agent): stop activat",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.4-nightly.20261206.4ef193f0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2949829566,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.46",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.46",
+      "published_at": "2026-12-06T15:36:43+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.5\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.4\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.5\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.4\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.46",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 4085785471,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.5",
+      "title": "QwenLM/qwen-code: Qwen Code Desktop v0.29.5",
+      "published_at": "2026-12-06T15:40:03+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at a0e171c6590aee49c8f4301c77daabe8f466e959 -->\n\n## What's Changed\n* fix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in https://github.com/QwenLM/qwen-code/pul",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at a0e171c6590aee49c8f4301c77daabe8f466e959 -->\n\n## What's Changed\n* fix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in https://github.com/QwenLM/qwen-code/pul",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Desktop v0.29.5",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 339437742,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261206032536-c2dcfe7",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261206032536-c2dcfe7",
+      "published_at": "2026-12-06T03:42:27+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.7.0；来源：main @ c2dcfe7280189f02561ee1f488958d3681ec792c。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261206032536-c2dcfe7/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.7.0；来源：main @ c2dcfe7280189f02561ee1f488958d3681ec792c。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261206032536-c2dcfe7/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261206032536-c2dcfe7",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
