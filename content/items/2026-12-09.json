@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "id": 3911590444,
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "published_at": "2026-12-08T22:34:04",
+      "original_language": "en",
+      "summary_en": "Climate & Sustainability",
+      "summary_zh": "Climate & Sustainability",
+      "source": "google_research",
+      "title_en": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 517303903,
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "title": "The political economy of multi-agent governance",
+      "published_at": "2026-12-09T00:00:00",
+      "original_language": "en",
+      "summary_en": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.",
+      "summary_zh": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.",
+      "source": "anthropic_research",
+      "title_en": "The political economy of multi-agent governance",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 3179397618,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8",
+      "title": "QwenLM/qwen-code: Release v0.29.8",
+      "published_at": "2026-12-09T17:04:10+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Web Shell PR badges and session details now show unresolved review thread counts, merge readiness, and draft state without extra GitHub API requests. ([#19564](https://github.com/QwenLM/qwen-code/pull/19564))\n- PR watch views add failure backoff, rate",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Web Shell PR badges and session details now show unresolved review thread counts, merge readiness, and draft state without extra GitHub API requests. ([#19564](https://github.com/QwenLM/qwen-code/pull/19564))\n- PR watch views add failure backoff, rate",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.8",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 796326360,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7-nightly.20261209.76d8fe5d",
+      "title": "QwenLM/qwen-code: Release v0.29.7-nightly.20261209.76d8fe5d",
+      "published_at": "2026-12-09T22:01:28+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.7-nightly.20261209.76d8fe5d -->\n\n## What's Changed\n* fix(serve,core): harden cold catalog sidecar retries, reuse org stamp on ETag misses, and complete cache-key/LRU tests by @wenshao in https://github.com/QwenL",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.29.7-nightly.20261209.76d8fe5d -->\n\n## What's Changed\n* fix(serve,core): harden cold catalog sidecar retries, reuse org stamp on ETag misses, and complete cache-key/LRU tests by @wenshao in https://github.com/QwenL",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.7-nightly.20261209.76d8fe5d",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1535715524,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.49",
+      "published_at": "2026-12-09T17:45:50+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.8\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.7\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.8\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.7\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.49",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3882053548,
+      "url": "https://github.com/QwenLM/open-computer-use/releases/tag/cua-driver-rs-v0.30.0",
+      "title": "QwenLM/open-computer-use: cua-driver-rs v0.30.0",
+      "published_at": "2026-12-09T18:40:23+00:00",
+      "original_language": "en",
+      "summary_en": "Qwen CUA Driver prebuilt binaries\n(vendored under `packages/cua-driver`).\n\n- **macOS**: codesigned + notarized universal binary + `QwenCuaDriver.app`\n- **Linux**: unsigned (x86_64 + arm64, glibc 2.31 floor)\n- **Windows**: unsigned UIAccess worker + native SDK payload\n  (x86_64 + arm64); deployments ",
+      "summary_zh": "Qwen CUA Driver prebuilt binaries\n(vendored under `packages/cua-driver`).\n\n- **macOS**: codesigned + notarized universal binary + `QwenCuaDriver.app`\n- **Linux**: unsigned (x86_64 + arm64, glibc 2.31 floor)\n- **Windows**: unsigned UIAccess worker + native SDK payload\n  (x86_64 + arm64); deployments ",
+      "source": "qwen_github",
+      "title_en": "QwenLM/open-computer-use: cua-driver-rs v0.30.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1401991735,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209112601-d22f542",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261209112601-d22f542",
+      "published_at": "2026-12-09T11:44:37+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.7.0；来源：release/2026-12-10 @ d22f5422fdc782a84160efb49ca6fa721097145a。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261209112601-d22f542/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.7.0；来源：release/2026-12-10 @ d22f5422fdc782a84160efb49ca6fa721097145a。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261209112601-d22f542/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261209112601-d22f542",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 384054273,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209095648-5113da7",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261209095648-5113da7",
+      "published_at": "2026-12-09T10:16:36+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.7.0；来源：release/2026-12-10 @ 5113da7a29d2b702668eac404b81f654c58224d9。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261209095648-5113da7/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.7.0；来源：release/2026-12-10 @ 5113da7a29d2b702668eac404b81f654c58224d9。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261209095648-5113da7/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261209095648-5113da7",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 449256446,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209092054-54e69f1",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261209092054-54e69f1",
+      "published_at": "2026-12-09T09:39:39+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.7.0；来源：release/2026-12-10 @ 54e69f159fd16699eca4ca288edd883667354fa7。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261209092054-54e69f1/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.7.0；来源：release/2026-12-10 @ 54e69f159fd16699eca4ca288edd883667354fa7。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261209092054-54e69f1/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261209092054-54e69f1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2309883139,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209090341-e0ffd17",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261209090341-e0ffd17",
+      "published_at": "2026-12-09T09:23:42+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.7.0；来源：release/2026-12-09 @ e0ffd17840447b4f6593f10a3886747d47a71c6c。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261209090341-e0ffd17/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.7.0；来源：release/2026-12-09 @ e0ffd17840447b4f6593f10a3886747d47a71c6c。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261209090341-e0ffd17/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261209090341-e0ffd17",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2428840403,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209090000-6a0e400",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261209090000-6a0e400",
+      "published_at": "2026-12-09T09:20:23+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.7.0；来源：release/2026-12-10 @ 6a0e400b5fa0c30d49f4206a3fe3b99a913a283f。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261209090000-6a0e400/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.7.0；来源：release/2026-12-10 @ 6a0e400b5fa0c30d49f4206a3fe3b99a913a283f。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261209090000-6a0e400/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261209090000-6a0e400",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
