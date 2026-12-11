@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "id": 3895734779,
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "title": "Understanding the acceleration in AI capabilities",
+      "published_at": "2026-12-10T00:00:00",
+      "original_language": "en",
+      "summary_en": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+      "summary_zh": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+      "source": "anthropic_research",
+      "title_en": "Understanding the acceleration in AI capabilities",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 108800507,
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+      "title": "Your thoughts on AI, 2026",
+      "published_at": "2026-12-10T00:00:00",
+      "original_language": "en",
+      "summary_en": "In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.",
+      "summary_zh": "In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.",
+      "source": "anthropic_research",
+      "title_en": "Your thoughts on AI, 2026",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 2459498174,
+      "url": "https://podcasters.spotify.com/pod/show/firstmark/episodes/Every-Piece-of-Software-Will-Need-to-Be-Rewritten--Matan-Grinberg-Factory-e3tuaht",
+      "title": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
+      "published_at": "2026-12-10T12:30:00",
+      "original_language": "en",
+      "summary_en": "<p>Can AI break encryption? Days after the US government urged a move to post-quantum cryptography, following discoveries made by AI labs, Matan Grinberg says it's time to worry, not panic, and to move fast. Matan is the co-founder and CEO of Factory, the $5 billion company behind the Droid coding a",
+      "summary_zh": "<p>Can AI break encryption? Days after the US government urged a move to post-quantum cryptography, following discoveries made by AI labs, Matan Grinberg says it's time to worry, not panic, and to move fast. Matan is the co-founder and CEO of Factory, the $5 billion company behind the Droid coding a",
+      "source": "mad_podcast",
+      "title_en": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 735466686,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9",
+      "title": "QwenLM/qwen-code: Release v0.29.9",
+      "published_at": "2026-12-10T17:55:12+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Web Shell now warns about low or critical disk space for the daemon data directory, local workspaces, and temp directory, checked every 30 seconds. ([#19842](https://github.com/QwenLM/qwen-code/pull/19842))\n- Sessions gain server-owned recencyAt order",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Web Shell now warns about low or critical disk space for the daemon data directory, local workspaces, and temp directory, checked every 30 seconds. ([#19842](https://github.com/QwenLM/qwen-code/pull/19842))\n- Sessions gain server-owned recencyAt order",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.9",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 594285018,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.50",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.50",
+      "published_at": "2026-12-10T18:31:35+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.9\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.8\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.9\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.8\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.50",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1816535884,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.9",
+      "title": "QwenLM/qwen-code: Qwen Code Desktop v0.29.9",
+      "published_at": "2026-12-10T18:26:42+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at ac1e0c8e26e91133d3c8bf8fa01ced7d8561c742 -->\n\n## What's Changed\n* fix(managed-agent): chunk Hosted Hook inputs above 60 KiB within the 8 MiB budget by @doudouOUC in https://github.com/QwenLM/qwen-code/pull/19393\n* feat(ci): s",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at ac1e0c8e26e91133d3c8bf8fa01ced7d8561c742 -->\n\n## What's Changed\n* fix(managed-agent): chunk Hosted Hook inputs above 60 KiB within the 8 MiB budget by @doudouOUC in https://github.com/QwenLM/qwen-code/pull/19393\n* feat(ci): s",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Desktop v0.29.9",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2444902440,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0",
+      "published_at": "2026-12-10T08:49:59+00:00",
+      "original_language": "en",
+      "summary_en": "## 1.7.0\n\n### Minor Changes\n\n- [#5395](https://github.com/MoonshotAI/kimi-code/pull/5395) [`8a9fe4c`](https://github.com/MoonshotAI/kimi-code/commit/8a9fe4c237463b05b3d9a54a7fb76969452b90e8) Thanks [@wbxl2000](https://github.com/wbxl2000)! - Go back and forward between the sessions you have viewed w",
+      "summary_zh": "## 1.7.0\n\n### Minor Changes\n\n- [#5395](https://github.com/MoonshotAI/kimi-code/pull/5395) [`8a9fe4c`](https://github.com/MoonshotAI/kimi-code/commit/8a9fe4c237463b05b3d9a54a7fb76969452b90e8) Thanks [@wbxl2000](https://github.com/wbxl2000)! - Go back and forward between the sessions you have viewed w",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 191127466,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.10.0",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.10.0",
+      "published_at": "2026-12-10T08:35:15+00:00",
+      "original_language": "en",
+      "summary_en": "### Minor Changes\n\n- [#4845](https://github.com/MoonshotAI/kimi-code/pull/4845) [`827dc5f`](https://github.com/MoonshotAI/kimi-code/commit/827dc5f507be6660e63b772b3d28fa64bbedfea2) Thanks [@sailist](https://github.com/sailist)! - Remove global full-text search (`/api/v1/search` and its config keys a",
+      "summary_zh": "### Minor Changes\n\n- [#4845](https://github.com/MoonshotAI/kimi-code/pull/4845) [`827dc5f`](https://github.com/MoonshotAI/kimi-code/commit/827dc5f507be6660e63b772b3d28fa64bbedfea2) Thanks [@sailist](https://github.com/sailist)! - Remove global full-text search (`/api/v1/search` and its config keys a",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.10.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 4175219305,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261210130838-b90ad00",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.1-canary.20261210130838-b90ad00",
+      "published_at": "2026-12-10T13:28:05+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.7.1；来源：main @ b90ad00eafed6f63812dd40219dd69f86c08ff3d。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.1-canary.20261210130838-b90ad00/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.7.1；来源：main @ b90ad00eafed6f63812dd40219dd69f86c08ff3d。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.1-canary.20261210130838-b90ad00/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.1-canary.20261210130838-b90ad00",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1357953978,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261210074638-1597e9c",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261210074638-1597e9c",
+      "published_at": "2026-12-10T08:05:35+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.7.0；来源：release/2026-12-10 @ 1597e9c3553f7e1cebbf534717275237f39da741。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261210074638-1597e9c/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.7.0；来源：release/2026-12-10 @ 1597e9c3553f7e1cebbf534717275237f39da741。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261210074638-1597e9c/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261210074638-1597e9c",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 65952671,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261210065038-5e82490",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261210065038-5e82490",
+      "published_at": "2026-12-10T07:09:14+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.7.0；来源：release/2026-12-10 @ 5e82490dfe70a3ef717d462e1e10867315e31894。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261210065038-5e82490/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.7.0；来源：release/2026-12-10 @ 5e82490dfe70a3ef717d462e1e10867315e31894。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.0-canary.20261210065038-5e82490/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.0-canary.20261210065038-5e82490",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
