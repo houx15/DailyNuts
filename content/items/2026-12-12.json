@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": 2504041437,
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "published_at": "2026-12-11T17:00:02",
+      "original_language": "en",
+      "summary_en": "Health & Bioscience",
+      "summary_zh": "Health & Bioscience",
+      "source": "google_research",
+      "title_en": "10 years: From a landmark paper to one million AI eye screenings",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 1378900346,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
+      "title": "deepseek-ai/deepseek-harness: v0.3.0-alpha.1",
+      "published_at": "2026-12-11T13:42:33+00:00",
+      "original_language": "en",
+      "summary_en": "[中文](#cn-v0.3.0-alpha.1) | [English](#en-v0.3.0-alpha.1)\n\n<h3 id=\"cn-v0.3.0-alpha.1\">新增功能</h3>\n\n- 支持导入已登录的 DeepSeek 账号的 DeepSeek 会话，并提供 \"聊天模式\" 对话体验，详见 [导入 DeepSeek 对话指南](https://deepseek-harness.github.io/deepseek-harness/guide/deepseek-chat-import)。 @LegGasai\n- 支持在设置的远程连接中查看和管理已登录设备与在线状态。 @EricMoin",
+      "summary_zh": "[中文](#cn-v0.3.0-alpha.1) | [English](#en-v0.3.0-alpha.1)\n\n<h3 id=\"cn-v0.3.0-alpha.1\">新增功能</h3>\n\n- 支持导入已登录的 DeepSeek 账号的 DeepSeek 会话，并提供 \"聊天模式\" 对话体验，详见 [导入 DeepSeek 对话指南](https://deepseek-harness.github.io/deepseek-harness/guide/deepseek-chat-import)。 @LegGasai\n- 支持在设置的远程连接中查看和管理已登录设备与在线状态。 @EricMoin",
+      "source": "deepseek_github",
+      "title_en": "deepseek-ai/deepseek-harness: v0.3.0-alpha.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3499466107,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261211032504-482a458",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.1-canary.20261211032504-482a458",
+      "published_at": "2026-12-11T03:42:38+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.7.1；来源：main @ 482a458e345d28ec10afff46a0b8e17ede4be088。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.1-canary.20261211032504-482a458/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.7.1；来源：main @ 482a458e345d28ec10afff46a0b8e17ede4be088。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.1-canary.20261211032504-482a458/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.1-canary.20261211032504-482a458",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
