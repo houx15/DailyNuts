@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "items": [
     {
-      "id": 2504041437,
+      "id": 1919201782,
       "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
       "title": "10 years: From a landmark paper to one million AI eye screenings",
       "published_at": "2026-12-11T17:00:02",
@@ -21,7 +21,26 @@
       ]
     },
     {
-      "id": 1378900346,
+      "id": 2271339504,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+      "title": "deepseek-ai/deepseek-harness: v0.3.0-rc.1",
+      "published_at": "2026-12-12T12:06:13+00:00",
+      "original_language": "en",
+      "summary_en": "[中文](#cn-v0.3.0-rc.1) | [English](#en-v0.3.0-rc.1)\r\n\r\n作为 0.3.0 系列的首个候选版本，本版本汇总了自 v0.2.2-rc.5 以来的主要用户和开发者相关变更。\r\n\r\n<h3 id=\"cn-v0.3.0-rc.1\">新增功能</h3>\r\n\r\n- 新增代码审阅页面：可集中查看和处理本人相关的 PR，页面内可打开会话与智能体协作审阅，单个变更请求也可在右侧边栏标签中打开。 @LegGasai, @shigma, @imccyu, @turtle2099, @ZiyaZhang\r\n- 新增安装和管理 MCP 与 CLI 连接器能力，提供 Li",
+      "summary_zh": "[中文](#cn-v0.3.0-rc.1) | [English](#en-v0.3.0-rc.1)\r\n\r\n作为 0.3.0 系列的首个候选版本，本版本汇总了自 v0.2.2-rc.5 以来的主要用户和开发者相关变更。\r\n\r\n<h3 id=\"cn-v0.3.0-rc.1\">新增功能</h3>\r\n\r\n- 新增代码审阅页面：可集中查看和处理本人相关的 PR，页面内可打开会话与智能体协作审阅，单个变更请求也可在右侧边栏标签中打开。 @LegGasai, @shigma, @imccyu, @turtle2099, @ZiyaZhang\r\n- 新增安装和管理 MCP 与 CLI 连接器能力，提供 Li",
+      "source": "deepseek_github",
+      "title_en": "deepseek-ai/deepseek-harness: v0.3.0-rc.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3364400072,
       "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
       "title": "deepseek-ai/deepseek-harness: v0.3.0-alpha.1",
       "published_at": "2026-12-11T13:42:33+00:00",
@@ -40,7 +59,121 @@
       ]
     },
     {
-      "id": 3499466107,
+      "id": 3914968625,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+      "title": "QwenLM/qwen-code: Release v0.29.10",
+      "published_at": "2026-12-12T05:17:57+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n_See the complete change list below._\n\n## Breaking Changes\n\nNo known breaking changes.\n\n## Complete Change List\n\n### Features\n\n- Web Shell now lists active pull requests before merged or closed ones and promotes the newest active PR in summary badges ac",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n_See the complete change list below._\n\n## Breaking Changes\n\nNo known breaking changes.\n\n## Complete Change List\n\n### Features\n\n- Web Shell now lists active pull requests before merged or closed ones and promotes the newest active PR in summary badges ac",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.29.10",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1816751344,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.51",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.51",
+      "published_at": "2026-12-12T05:56:50+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.10\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.9\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK rele",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.10\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.29.9\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK rele",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.51",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1299484546,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.10",
+      "title": "QwenLM/qwen-code: Qwen Code Desktop v0.29.10",
+      "published_at": "2026-12-12T06:09:45+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at 86ea6cbe6eae27867350a5a0c10bd837ba559d1e -->\n\n## What's Changed\n* test(managed-agent): queue a message before checking the claim's Turn plan by @doudouOUC in https://github.com/QwenLM/qwen-code/pull/19894\n* fix(managed-agent)",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at 86ea6cbe6eae27867350a5a0c10bd837ba559d1e -->\n\n## What's Changed\n* test(managed-agent): queue a message before checking the claim's Turn plan by @doudouOUC in https://github.com/QwenLM/qwen-code/pull/19894\n* fix(managed-agent)",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Desktop v0.29.10",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2457470465,
+      "url": "https://github.com/QwenLM/open-computer-use/releases/tag/cua-driver-rs-v0.32.0",
+      "title": "QwenLM/open-computer-use: cua-driver-rs v0.32.0",
+      "published_at": "2026-12-12T08:38:01+00:00",
+      "original_language": "en",
+      "summary_en": "Qwen CUA Driver prebuilt binaries\n(vendored under `packages/cua-driver`).\n\n- **macOS**: codesigned + notarized universal binary + `QwenCuaDriver.app`\n- **Linux**: unsigned (x86_64 + arm64, glibc 2.31 floor)\n- **Windows**: unsigned UIAccess worker + native SDK payload\n  (x86_64 + arm64); deployments ",
+      "summary_zh": "Qwen CUA Driver prebuilt binaries\n(vendored under `packages/cua-driver`).\n\n- **macOS**: codesigned + notarized universal binary + `QwenCuaDriver.app`\n- **Linux**: unsigned (x86_64 + arm64, glibc 2.31 floor)\n- **Windows**: unsigned UIAccess worker + native SDK payload\n  (x86_64 + arm64); deployments ",
+      "source": "qwen_github",
+      "title_en": "QwenLM/open-computer-use: cua-driver-rs v0.32.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1778300561,
+      "url": "https://github.com/QwenLM/open-computer-use/releases/tag/cua-driver-rs-v0.31.0",
+      "title": "QwenLM/open-computer-use: cua-driver-rs v0.31.0",
+      "published_at": "2026-12-11T03:35:00+00:00",
+      "original_language": "en",
+      "summary_en": "Qwen CUA Driver prebuilt binaries\n(vendored under `packages/cua-driver`).\n\n- **macOS**: codesigned + notarized universal binary + `QwenCuaDriver.app`\n- **Linux**: unsigned (x86_64 + arm64, glibc 2.31 floor)\n- **Windows**: unsigned UIAccess worker + native SDK payload\n  (x86_64 + arm64); deployments ",
+      "summary_zh": "Qwen CUA Driver prebuilt binaries\n(vendored under `packages/cua-driver`).\n\n- **macOS**: codesigned + notarized universal binary + `QwenCuaDriver.app`\n- **Linux**: unsigned (x86_64 + arm64, glibc 2.31 floor)\n- **Windows**: unsigned UIAccess worker + native SDK payload\n  (x86_64 + arm64); deployments ",
+      "source": "qwen_github",
+      "title_en": "QwenLM/open-computer-use: cua-driver-rs v0.31.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 986063630,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261212062741-2c23a7c",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.1-canary.20261212062741-2c23a7c",
+      "published_at": "2026-12-12T06:47:29+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.7.1；来源：main @ 2c23a7cce15492b98874c4aa4d1d850dec0cfee1。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.1-canary.20261212062741-2c23a7c/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.7.1；来源：main @ 2c23a7cce15492b98874c4aa4d1d850dec0cfee1。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.7.1-canary.20261212062741-2c23a7c/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.1-canary.20261212062741-2c23a7c",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1238522862,
       "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261211032504-482a458",
       "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.1-canary.20261211032504-482a458",
       "published_at": "2026-12-11T03:42:38+00:00",
