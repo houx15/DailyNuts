@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": 4252577291,
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "published_at": "2026-12-15T20:59:02",
+      "original_language": "en",
+      "summary_en": "Algorithms & Theory",
+      "summary_zh": "Algorithms & Theory",
+      "source": "google_research",
+      "title_en": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 871049,
+      "url": "http://arxiv.org/abs/2612.24235v1",
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "published_at": "2026-12-15T11:04:56+00:00",
+      "original_language": "en",
+      "summary_en": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures beyond post-hoc interve",
+      "summary_zh": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures beyond post-hoc interve",
+      "source": "arxiv_cs_cl",
+      "title_en": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 971923353,
+      "url": "http://arxiv.org/abs/2612.24210v1",
+      "title": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
+      "published_at": "2026-12-15T10:47:08+00:00",
+      "original_language": "en",
+      "summary_en": "Embodied agents in extended reality (XR) should be able to understand and generate movement, respond to complex requests, and acquire new skills from demonstrations. We propose (1) a modular target architecture connecting multimodal capture, an XR application with a reasoning-enabled motion-language",
+      "summary_zh": "Embodied agents in extended reality (XR) should be able to understand and generate movement, respond to complex requests, and acquire new skills from demonstrations. We propose (1) a modular target architecture connecting multimodal capture, an XR application with a reasoning-enabled motion-language",
+      "source": "arxiv_cs_cl",
+      "title_en": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2029150168,
+      "url": "http://arxiv.org/abs/2612.24203v1",
+      "title": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
+      "published_at": "2026-12-15T10:45:13+00:00",
+      "original_language": "en",
+      "summary_en": "Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge. Evaluating such decompositions requires a benchmark on which the two sources can be measured separate",
+      "summary_zh": "Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge. Evaluating such decompositions requires a benchmark on which the two sources can be measured separate",
+      "source": "arxiv_cs_cl",
+      "title_en": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2087384738,
+      "url": "http://arxiv.org/abs/2612.24190v1",
+      "title": "ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation",
+      "published_at": "2026-12-15T10:38:49+00:00",
+      "original_language": "en",
+      "summary_en": "Recent advances in vision-language models have significantly promoted open-vocabulary remote sensing image semantic segmentation (OVRSIS). However, existing methods typically rely on isolated class names or fixed textual prompts, which provide limited visual guidance for remote sensing categories th",
+      "summary_zh": "Recent advances in vision-language models have significantly promoted open-vocabulary remote sensing image semantic segmentation (OVRSIS). However, existing methods typically rely on isolated class names or fixed textual prompts, which provide limited visual guidance for remote sensing categories th",
+      "source": "arxiv_cs_cl",
+      "title_en": "ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2586986823,
+      "url": "http://arxiv.org/abs/2612.24182v1",
+      "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
+      "published_at": "2026-12-15T10:34:52+00:00",
+      "original_language": "en",
+      "summary_en": "Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are performed, and actions are ",
+      "summary_zh": "Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are performed, and actions are ",
+      "source": "arxiv_cs_cl",
+      "title_en": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3139528786,
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "published_at": "2026-12-15T00:00:00",
+      "original_language": "en",
+      "summary_en": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+      "summary_zh": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+      "source": "anthropic_research",
+      "title_en": "Anthropic Economic Index report: Undercurrents",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 4159948973,
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "title": "Anthropic Economic Index data release: December 2026",
+      "published_at": "2026-12-15T00:00:00",
+      "original_language": "en",
+      "summary_en": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+      "summary_zh": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+      "source": "anthropic_research",
+      "title_en": "Anthropic Economic Index data release: December 2026",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 586047161,
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "title": "Evidence from scaling agents at Anthropic",
+      "published_at": "2026-12-15T00:00:00",
+      "original_language": "en",
+      "summary_en": "Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&amp;D and science.",
+      "summary_zh": "Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&amp;D and science.",
+      "source": "anthropic_research",
+      "title_en": "Evidence from scaling agents at Anthropic",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 3979863494,
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "published_at": "2026-12-15T00:00:00",
+      "original_language": "en",
+      "summary_en": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "summary_zh": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "source": "anthropic_news",
+      "title_en": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 3275437561,
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "published_at": "2026-12-15T00:00:00",
+      "original_language": "en",
+      "summary_en": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "summary_zh": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "source": "anthropic_news",
+      "title_en": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 2455302238,
+      "url": "https://unsupervised-learning.simplecast.com/episodes/ep-99-whats-next-for-ai-training-data-synthetic-data-rl-owning-your-model-Fj2Lb8Ok",
+      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
+      "published_at": "2026-12-14T13:55:09",
+      "original_language": "en",
+      "summary_en": "DatologyAI co-founder and CEO Ari Morcos joins Jacob Effron to talk about why data is one of the most underinvested levers in AI, and why curating it well matters more than ever as compute stays scarce.\n\nAri trained as a neuroscientist before moving into machine learning and has worked at Google Dee",
+      "summary_zh": "DatologyAI co-founder and CEO Ari Morcos joins Jacob Effron to talk about why data is one of the most underinvested levers in AI, and why curating it well matters more than ever as compute stays scarce.\n\nAri trained as a neuroscientist before moving into machine learning and has worked at Google Dee",
+      "source": "unsupervised_learning",
+      "title_en": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 3287237069,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
+      "title": "QwenLM/qwen-code: Release v0.30.3",
+      "published_at": "2026-12-15T19:20:46+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Session PR detail cards gain Update branch and Dismiss requested changes actions, plus single-PR refresh in the conversation header PR entry. ([#20346](https://github.com/QwenLM/qwen-code/pull/20346))\n- Sessions auto-compact once and retry the pending",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Session PR detail cards gain Update branch and Dismiss requested changes actions, plus single-PR refresh in the conversation header PR entry. ([#20346](https://github.com/QwenLM/qwen-code/pull/20346))\n- Sessions auto-compact once and retry the pending",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.30.3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3209068182,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2",
+      "title": "QwenLM/qwen-code: Release v0.30.2",
+      "published_at": "2026-12-15T14:28:08+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Goal verifier feedback is retained until the continuation carrying it reaches the model, so rejected completions keep their reason. ([#20597](https://github.com/QwenLM/qwen-code/pull/20597))\n- Adds a one-click Care Mode preset with high-contrast color",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Goal verifier feedback is retained until the continuation carrying it reaches the model, so rejected completions keep their reason. ([#20597](https://github.com/QwenLM/qwen-code/pull/20597))\n- Adds a one-click Care Mode preset with high-contrast color",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.30.2",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 708226832,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2-preview.0",
+      "title": "QwenLM/qwen-code: Release v0.30.2-preview.0",
+      "published_at": "2026-12-15T18:39:12+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.30.2-preview.0 -->\n\n## What's Changed\n* fix(core): keep Goal verifier feedback that never reached the model by @qqqys in https://github.com/QwenLM/qwen-code/pull/20597\n* fix(web-shell): close V1-V4 cross-mode Manag",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.30.2-preview.0 -->\n\n## What's Changed\n* fix(core): keep Goal verifier feedback that never reached the model by @qqqys in https://github.com/QwenLM/qwen-code/pull/20597\n* fix(web-shell): close V1-V4 cross-mode Manag",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.30.2-preview.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 4064253541,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2-nightly.20261215.5091f3fd",
+      "title": "QwenLM/qwen-code: Release v0.30.2-nightly.20261215.5091f3fd",
+      "published_at": "2026-12-15T22:13:14+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.30.2-nightly.20261215.5091f3fd -->\n\n## What's Changed\n* feat(web-shell,serve): add Update Branch and Dismiss Requested Changes to session PR details by @wenshao in https://github.com/QwenLM/qwen-code/pull/20346\n* f",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.30.2-nightly.20261215.5091f3fd -->\n\n## What's Changed\n* feat(web-shell,serve): add Update Branch and Dismiss Requested Changes to session PR details by @wenshao in https://github.com/QwenLM/qwen-code/pull/20346\n* f",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.30.2-nightly.20261215.5091f3fd",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 421857969,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
+      "title": "QwenLM/qwen-code: Release v0.30.1",
+      "published_at": "2026-12-15T05:10:06+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- Managed Agent approval modes are now consistent across session creation, readback, and policy changes, with unsupported modes returning the available list. ([#20341](https://github.com/QwenLM/qwen-code/pull/20341), [#20371](https://github.com/QwenLM/q",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- Managed Agent approval modes are now consistent across session creation, readback, and policy changes, with unsupported modes returning the available list. ([#20341](https://github.com/QwenLM/qwen-code/pull/20341), [#20371](https://github.com/QwenLM/q",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.30.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2877849394,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.1",
+      "published_at": "2026-12-15T14:50:33+00:00",
+      "original_language": "en",
+      "summary_en": "## 1.7.1\n\n### Patch Changes\n\n- [#6178](https://github.com/MoonshotAI/kimi-code/pull/6178) [`b90ad00`](https://github.com/MoonshotAI/kimi-code/commit/b90ad00eafed6f63812dd40219dd69f86c08ff3d) Thanks [@sailist](https://github.com/sailist)! - Write Bash command output directly to the task log file and ",
+      "summary_zh": "## 1.7.1\n\n### Patch Changes\n\n- [#6178](https://github.com/MoonshotAI/kimi-code/pull/6178) [`b90ad00`](https://github.com/MoonshotAI/kimi-code/commit/b90ad00eafed6f63812dd40219dd69f86c08ff3d) Thanks [@sailist](https://github.com/sailist)! - Write Bash command output directly to the task log file and ",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2491681772,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.10.1",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.10.1",
+      "published_at": "2026-12-15T14:31:15+00:00",
+      "original_language": "en",
+      "summary_en": "### Patch Changes\n\n- [#6234](https://github.com/MoonshotAI/kimi-code/pull/6234) [`9a3d0db`](https://github.com/MoonshotAI/kimi-code/commit/9a3d0db34442fc5cd17ed0021fa30f51f4052b81) Thanks [@liruifengv](https://github.com/liruifengv)! - Show the turn Kimi continues after a `Stop` hook blocks below th",
+      "summary_zh": "### Patch Changes\n\n- [#6234](https://github.com/MoonshotAI/kimi-code/pull/6234) [`9a3d0db`](https://github.com/MoonshotAI/kimi-code/commit/9a3d0db34442fc5cd17ed0021fa30f51f4052b81) Thanks [@liruifengv](https://github.com/liruifengv)! - Show the turn Kimi continues after a `Stop` hook blocks below th",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.10.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3756805869,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261215134607-8480a91",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261215134607-8480a91",
+      "published_at": "2026-12-15T14:07:35+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：release/2026-12-16 @ 8480a91027e96d0190b00277c9ddf22103897e75。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261215134607-8480a91/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：release/2026-12-16 @ 8480a91027e96d0190b00277c9ddf22103897e75。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261215134607-8480a91/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261215134607-8480a91",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2467798462,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261215134214-3518469",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261215134214-3518469",
+      "published_at": "2026-12-15T13:58:43+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：release/2026-12-16 @ 351846906af5e1dbd855d455ee6e1261e9d7cc59。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261215134214-3518469/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：release/2026-12-16 @ 351846906af5e1dbd855d455ee6e1261e9d7cc59。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261215134214-3518469/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261215134214-3518469",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 139619599,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261215131845-ad556ae",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261215131845-ad556ae",
+      "published_at": "2026-12-15T13:39:56+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：release/2026-12-16 @ ad556aeca9beeba97c9ef0f238923c47a47b0cef。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261215131845-ad556ae/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：release/2026-12-16 @ ad556aeca9beeba97c9ef0f238923c47a47b0cef。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261215131845-ad556ae/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261215131845-ad556ae",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
