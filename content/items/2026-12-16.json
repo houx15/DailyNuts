@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "items": [
     {
-      "id": 4252577291,
+      "id": 388015161,
       "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
       "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
       "published_at": "2026-12-15T20:59:02",
@@ -21,15 +21,15 @@
       ]
     },
     {
-      "id": 871049,
-      "url": "http://arxiv.org/abs/2612.24235v1",
-      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
-      "published_at": "2026-12-15T11:04:56+00:00",
+      "id": 305951440,
+      "url": "http://arxiv.org/abs/2612.25148v1",
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "published_at": "2026-12-15T18:59:39+00:00",
       "original_language": "en",
-      "summary_en": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures beyond post-hoc interve",
-      "summary_zh": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures beyond post-hoc interve",
+      "summary_en": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr",
+      "summary_zh": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr",
       "source": "arxiv_cs_cl",
-      "title_en": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "title_en": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
       "title_zh": "",
       "theme": "arch",
       "categories_en": [
@@ -40,15 +40,15 @@
       ]
     },
     {
-      "id": 971923353,
-      "url": "http://arxiv.org/abs/2612.24210v1",
-      "title": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
-      "published_at": "2026-12-15T10:47:08+00:00",
+      "id": 242589367,
+      "url": "http://arxiv.org/abs/2612.25141v1",
+      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+      "published_at": "2026-12-15T18:58:43+00:00",
       "original_language": "en",
-      "summary_en": "Embodied agents in extended reality (XR) should be able to understand and generate movement, respond to complex requests, and acquire new skills from demonstrations. We propose (1) a modular target architecture connecting multimodal capture, an XR application with a reasoning-enabled motion-language",
-      "summary_zh": "Embodied agents in extended reality (XR) should be able to understand and generate movement, respond to complex requests, and acquire new skills from demonstrations. We propose (1) a modular target architecture connecting multimodal capture, an XR application with a reasoning-enabled motion-language",
+      "summary_en": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves und",
+      "summary_zh": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves und",
       "source": "arxiv_cs_cl",
-      "title_en": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
+      "title_en": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
       "title_zh": "",
       "theme": "arch",
       "categories_en": [
@@ -59,15 +59,15 @@
       ]
     },
     {
-      "id": 2029150168,
-      "url": "http://arxiv.org/abs/2612.24203v1",
-      "title": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
-      "published_at": "2026-12-15T10:45:13+00:00",
+      "id": 485899245,
+      "url": "http://arxiv.org/abs/2612.25139v1",
+      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "published_at": "2026-12-15T18:58:23+00:00",
       "original_language": "en",
-      "summary_en": "Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge. Evaluating such decompositions requires a benchmark on which the two sources can be measured separate",
-      "summary_zh": "Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge. Evaluating such decompositions requires a benchmark on which the two sources can be measured separate",
+      "summary_en": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We prop",
+      "summary_zh": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We prop",
       "source": "arxiv_cs_cl",
-      "title_en": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
+      "title_en": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
       "title_zh": "",
       "theme": "arch",
       "categories_en": [
@@ -78,15 +78,15 @@
       ]
     },
     {
-      "id": 2087384738,
-      "url": "http://arxiv.org/abs/2612.24190v1",
-      "title": "ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation",
-      "published_at": "2026-12-15T10:38:49+00:00",
+      "id": 877285127,
+      "url": "http://arxiv.org/abs/2612.25133v1",
+      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "published_at": "2026-12-15T18:56:58+00:00",
       "original_language": "en",
-      "summary_en": "Recent advances in vision-language models have significantly promoted open-vocabulary remote sensing image semantic segmentation (OVRSIS). However, existing methods typically rely on isolated class names or fixed textual prompts, which provide limited visual guidance for remote sensing categories th",
-      "summary_zh": "Recent advances in vision-language models have significantly promoted open-vocabulary remote sensing image semantic segmentation (OVRSIS). However, existing methods typically rely on isolated class names or fixed textual prompts, which provide limited visual guidance for remote sensing categories th",
+      "summary_en": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different d",
+      "summary_zh": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different d",
       "source": "arxiv_cs_cl",
-      "title_en": "ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation",
+      "title_en": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
       "title_zh": "",
       "theme": "arch",
       "categories_en": [
@@ -97,15 +97,15 @@
       ]
     },
     {
-      "id": 2586986823,
-      "url": "http://arxiv.org/abs/2612.24182v1",
-      "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
-      "published_at": "2026-12-15T10:34:52+00:00",
+      "id": 1473127985,
+      "url": "http://arxiv.org/abs/2612.25122v1",
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "published_at": "2026-12-15T18:54:04+00:00",
       "original_language": "en",
-      "summary_en": "Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are performed, and actions are ",
-      "summary_zh": "Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are performed, and actions are ",
+      "summary_en": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorizatio",
+      "summary_zh": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorizatio",
       "source": "arxiv_cs_cl",
-      "title_en": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
+      "title_en": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
       "title_zh": "",
       "theme": "arch",
       "categories_en": [
@@ -116,7 +116,7 @@
       ]
     },
     {
-      "id": 3139528786,
+      "id": 3829332359,
       "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
       "title": "Anthropic Economic Index report: Undercurrents",
       "published_at": "2026-12-15T00:00:00",
@@ -135,7 +135,7 @@
       ]
     },
     {
-      "id": 4159948973,
+      "id": 4266106657,
       "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
       "title": "Anthropic Economic Index data release: December 2026",
       "published_at": "2026-12-15T00:00:00",
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "id": 586047161,
+      "id": 1720801511,
       "url": "https://www.anthropic.com/institute/scaling-agents",
       "title": "Evidence from scaling agents at Anthropic",
       "published_at": "2026-12-15T00:00:00",
@@ -173,7 +173,26 @@
       ]
     },
     {
-      "id": 3979863494,
+      "id": 2899727340,
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "published_at": "2026-12-16T00:00:00",
+      "original_language": "en",
+      "summary_en": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "summary_zh": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "source": "anthropic_news",
+      "title_en": "Advancing the Model Hardware Standard with Arm",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 2181573970,
       "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "title": "Policy principles for embedding independent evaluators in frontier AI companies",
       "published_at": "2026-12-15T00:00:00",
@@ -192,7 +211,7 @@
       ]
     },
     {
-      "id": 3275437561,
+      "id": 4292863964,
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "published_at": "2026-12-15T00:00:00",
@@ -211,7 +230,7 @@
       ]
     },
     {
-      "id": 2455302238,
+      "id": 3027047286,
       "url": "https://unsupervised-learning.simplecast.com/episodes/ep-99-whats-next-for-ai-training-data-synthetic-data-rl-owning-your-model-Fj2Lb8Ok",
       "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
       "published_at": "2026-12-14T13:55:09",
@@ -230,7 +249,26 @@
       ]
     },
     {
-      "id": 3287237069,
+      "id": 2550583720,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3",
+      "title": "deepseek-ai/deepseek-harness: v0.3.0-rc.3",
+      "published_at": "2026-12-16T08:22:41+00:00",
+      "original_language": "en",
+      "summary_en": "[中文](#cn-v0.3.0-rc.3) | [English](#en-v0.3.0-rc.3)\n\n<h3 id=\"cn-v0.3.0-rc.3\">新增功能</h3>\n\n- 默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。 @Tuyixiang, @CreatixChu\n\n### 体验优化\n\n- 优化自动电脑操作（CUA）投屏预览，并在界面中显示虚拟指针，呈现智能体操作移动轨迹和点击位置 @CreatixChu, @yudshj\n\n### 问题修复\n\n- 修复聊天模式在启用插件时会额外带入非预期工具的问题 @LegGasai\n- 修复 macOS 上 CUA 窗口截图可能选",
+      "summary_zh": "[中文](#cn-v0.3.0-rc.3) | [English](#en-v0.3.0-rc.3)\n\n<h3 id=\"cn-v0.3.0-rc.3\">新增功能</h3>\n\n- 默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。 @Tuyixiang, @CreatixChu\n\n### 体验优化\n\n- 优化自动电脑操作（CUA）投屏预览，并在界面中显示虚拟指针，呈现智能体操作移动轨迹和点击位置 @CreatixChu, @yudshj\n\n### 问题修复\n\n- 修复聊天模式在启用插件时会额外带入非预期工具的问题 @LegGasai\n- 修复 macOS 上 CUA 窗口截图可能选",
+      "source": "deepseek_github",
+      "title_en": "deepseek-ai/deepseek-harness: v0.3.0-rc.3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 218552761,
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
       "title": "QwenLM/qwen-code: Release v0.30.3",
       "published_at": "2026-12-15T19:20:46+00:00",
@@ -249,7 +287,7 @@
       ]
     },
     {
-      "id": 3209068182,
+      "id": 2371050002,
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2",
       "title": "QwenLM/qwen-code: Release v0.30.2",
       "published_at": "2026-12-15T14:28:08+00:00",
@@ -268,7 +306,7 @@
       ]
     },
     {
-      "id": 708226832,
+      "id": 282266835,
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2-preview.0",
       "title": "QwenLM/qwen-code: Release v0.30.2-preview.0",
       "published_at": "2026-12-15T18:39:12+00:00",
@@ -287,7 +325,7 @@
       ]
     },
     {
-      "id": 4064253541,
+      "id": 377936285,
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2-nightly.20261215.5091f3fd",
       "title": "QwenLM/qwen-code: Release v0.30.2-nightly.20261215.5091f3fd",
       "published_at": "2026-12-15T22:13:14+00:00",
@@ -306,7 +344,7 @@
       ]
     },
     {
-      "id": 421857969,
+      "id": 548834950,
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
       "title": "QwenLM/qwen-code: Release v0.30.1",
       "published_at": "2026-12-15T05:10:06+00:00",
@@ -325,7 +363,26 @@
       ]
     },
     {
-      "id": 2877849394,
+      "id": 92780296,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261216032428-15a2e05",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261216032428-15a2e05",
+      "published_at": "2026-12-16T03:46:15+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ 15a2e059fc6b2108d2916c926649d262a2374a68。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261216032428-15a2e05/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ 15a2e059fc6b2108d2916c926649d262a2374a68。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261216032428-15a2e05/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261216032428-15a2e05",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1380958502,
       "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1",
       "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.1",
       "published_at": "2026-12-15T14:50:33+00:00",
@@ -344,7 +401,7 @@
       ]
     },
     {
-      "id": 2491681772,
+      "id": 3774427483,
       "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.10.1",
       "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.10.1",
       "published_at": "2026-12-15T14:31:15+00:00",
@@ -363,7 +420,7 @@
       ]
     },
     {
-      "id": 3756805869,
+      "id": 451654278,
       "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261215134607-8480a91",
       "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261215134607-8480a91",
       "published_at": "2026-12-15T14:07:35+00:00",
@@ -382,7 +439,7 @@
       ]
     },
     {
-      "id": 2467798462,
+      "id": 3449625321,
       "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261215134214-3518469",
       "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261215134214-3518469",
       "published_at": "2026-12-15T13:58:43+00:00",
@@ -391,25 +448,6 @@
       "summary_zh": "目标版本：1.8.0；来源：release/2026-12-16 @ 351846906af5e1dbd855d455ee6e1261e9d7cc59。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261215134214-3518469/Windows-Bash-Sources.tar)",
       "source": "moonshot_github",
       "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261215134214-3518469",
-      "title_zh": "",
-      "theme": "release",
-      "categories_en": [
-        "Release"
-      ],
-      "categories_zh": [
-        "发布"
-      ]
-    },
-    {
-      "id": 139619599,
-      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261215131845-ad556ae",
-      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261215131845-ad556ae",
-      "published_at": "2026-12-15T13:39:56+00:00",
-      "original_language": "en",
-      "summary_en": "目标版本：1.8.0；来源：release/2026-12-16 @ ad556aeca9beeba97c9ef0f238923c47a47b0cef。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261215131845-ad556ae/Windows-Bash-Sources.tar)",
-      "summary_zh": "目标版本：1.8.0；来源：release/2026-12-16 @ ad556aeca9beeba97c9ef0f238923c47a47b0cef。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261215131845-ad556ae/Windows-Bash-Sources.tar)",
-      "source": "moonshot_github",
-      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261215131845-ad556ae",
       "title_zh": "",
       "theme": "release",
       "categories_en": [

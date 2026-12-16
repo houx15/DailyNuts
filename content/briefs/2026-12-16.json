@@ -1,25 +1,26 @@
 {
   "date": "2026-12-16",
-  "headline_en": "22 items collected today",
-  "lede_en": "22 items collected today.",
+  "headline_en": "24 items collected today",
+  "lede_en": "24 items collected today.",
   "sections_en": [],
   "top_picks": [
-    4252577291,
-    871049,
-    971923353
+    388015161,
+    305951440,
+    242589367
   ],
-  "item_count": 22,
+  "item_count": 24,
   "source_breakdown": {
     "google_research": 1,
     "arxiv_cs_cl": 5,
     "anthropic_research": 3,
-    "anthropic_news": 2,
+    "anthropic_news": 3,
     "unsupervised_learning": 1,
+    "deepseek_github": 1,
     "qwen_github": 5,
     "moonshot_github": 5
   },
-  "generated_at": "2026-12-16T03:26:02.667303Z",
-  "headline_zh": "今日共采集 22 项内容",
-  "lede_zh": "今日共采集 22 项内容。",
+  "generated_at": "2026-12-16T18:38:16.778057Z",
+  "headline_zh": "今日共采集 24 项内容",
+  "lede_zh": "今日共采集 24 项内容。",
   "sections_zh": []
 }
