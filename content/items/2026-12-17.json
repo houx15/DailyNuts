@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": 965673923,
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "title": "Building planetary resilience against disease outbreaks",
+      "published_at": "2026-12-16T21:50:44",
+      "original_language": "en",
+      "summary_en": "Earth AI",
+      "summary_zh": "Earth AI",
+      "source": "google_research",
+      "title_en": "Building planetary resilience against disease outbreaks",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 3587849738,
+      "url": "http://arxiv.org/abs/2612.27231v1",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "published_at": "2026-12-16T18:59:56+00:00",
+      "original_language": "en",
+      "summary_en": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the ",
+      "summary_zh": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the ",
+      "source": "arxiv_cs_cl",
+      "title_en": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3245083258,
+      "url": "http://arxiv.org/abs/2612.27226v1",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "published_at": "2026-12-16T18:59:31+00:00",
+      "original_language": "en",
+      "summary_en": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a t",
+      "summary_zh": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a t",
+      "source": "arxiv_cs_cl",
+      "title_en": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 4066951582,
+      "url": "http://arxiv.org/abs/2612.27214v1",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "published_at": "2026-12-16T18:58:06+00:00",
+      "original_language": "en",
+      "summary_en": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices insi",
+      "summary_zh": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices insi",
+      "source": "arxiv_cs_cl",
+      "title_en": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3787369917,
+      "url": "http://arxiv.org/abs/2612.27211v1",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "published_at": "2026-12-16T18:56:23+00:00",
+      "original_language": "en",
+      "summary_en": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gi",
+      "summary_zh": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gi",
+      "source": "arxiv_cs_cl",
+      "title_en": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1672800944,
+      "url": "http://arxiv.org/abs/2612.27198v1",
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "published_at": "2026-12-16T18:53:39+00:00",
+      "original_language": "en",
+      "summary_en": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to s",
+      "summary_zh": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to s",
+      "source": "arxiv_cs_cl",
+      "title_en": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2840381631,
+      "url": "https://unsupervised-learning.simplecast.com/episodes/ep-100-the-state-of-compute-with-sail-ceo-neil-movva-Uz5_F6Ha",
+      "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "published_at": "2026-12-17T13:55:47",
+      "original_language": "en",
+      "summary_en": "Neil Movva, founder of Sail Inference, argues that AI's next winners won't outbid the frontier labs for the same megawatts. They'll use different ones.\n\nNeil spends his days buying GPU capacity around the world and selling inference by the token. That gives him a rare view of how the compute market ",
+      "summary_zh": "Neil Movva, founder of Sail Inference, argues that AI's next winners won't outbid the frontier labs for the same megawatts. They'll use different ones.\n\nNeil spends his days buying GPU capacity around the world and selling inference by the token. That gives him a rare view of how the compute market ",
+      "source": "unsupervised_learning",
+      "title_en": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 1931344333,
+      "url": "https://podcasters.spotify.com/pod/show/firstmark/episodes/AI-Cracked-Riemann--But-Can-It-Really-Invent---Kenneth-Stanley-ex-OpenAI-e3ueanl",
+      "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
+      "published_at": "2026-12-17T12:30:01",
+      "original_language": "en",
+      "summary_en": "<p>AI may have just proved the Riemann hypothesis. So can it really invent? Ex-OpenAI research lead Kenneth Stanley, co-author of the cult classic Why Greatness Cannot Be Planned, says solving one of the great open problems in mathematics and having an original idea are different things. Ken is a fo",
+      "summary_zh": "<p>AI may have just proved the Riemann hypothesis. So can it really invent? Ex-OpenAI research lead Kenneth Stanley, co-author of the cult classic Why Greatness Cannot Be Planned, says solving one of the great open problems in mathematics and having an original idea are different things. Ken is a fo",
+      "source": "mad_podcast",
+      "title_en": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 979483200,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4",
+      "title": "deepseek-ai/deepseek-harness: v0.3.0-rc.4",
+      "published_at": "2026-12-17T11:51:53+00:00",
+      "original_language": "en",
+      "summary_en": "[中文](#cn-v0.3.0-rc.4) | [English](#en-v0.3.0-rc.4)\n\n<h3 id=\"cn-v0.3.0-rc.4\">体验优化</h3>\n\n- 优化 Bash 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令。 @koalazf99\n\n<h3 id=\"en-v0.3.0-rc.4\">Improvements</h3>\n\n- Improve Bash tool parameter compatibility so commands run directly when `description` is omitted at execu",
+      "summary_zh": "[中文](#cn-v0.3.0-rc.4) | [English](#en-v0.3.0-rc.4)\n\n<h3 id=\"cn-v0.3.0-rc.4\">体验优化</h3>\n\n- 优化 Bash 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令。 @koalazf99\n\n<h3 id=\"en-v0.3.0-rc.4\">Improvements</h3>\n\n- Improve Bash tool parameter compatibility so commands run directly when `description` is omitted at execu",
+      "source": "deepseek_github",
+      "title_en": "deepseek-ai/deepseek-harness: v0.3.0-rc.4",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3034732596,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
+      "title": "QwenLM/qwen-code: Release v0.30.5",
+      "published_at": "2026-12-17T01:19:53+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- Web Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Auto-merge, and Draft PR support. ([#20625](https://github.com/QwenLM/qwen-code/pull/20625), [#20790](https://github.com/QwenLM/qwen-code/pull/207",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- Web Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Auto-merge, and Draft PR support. ([#20625](https://github.com/QwenLM/qwen-code/pull/20625), [#20790](https://github.com/QwenLM/qwen-code/pull/207",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.30.5",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3320611571,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.56",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.56",
+      "published_at": "2026-12-17T01:54:14+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.5\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.3\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.5\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.3\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.56",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 876323903,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261217103422-942eaa9",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261217103422-942eaa9",
+      "published_at": "2026-12-17T11:06:44+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ 942eaa9e9930d60f13378b5b8729b08d901d87e2。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261217103422-942eaa9/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ 942eaa9e9930d60f13378b5b8729b08d901d87e2。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261217103422-942eaa9/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261217103422-942eaa9",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 4104576791,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261217071702-a21ce63",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261217071702-a21ce63",
+      "published_at": "2026-12-17T07:33:37+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ a21ce63a655f80e6a0979c0bc8625740d2b1348b。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261217071702-a21ce63/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ a21ce63a655f80e6a0979c0bc8625740d2b1348b。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261217071702-a21ce63/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261217071702-a21ce63",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2684179152,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261217052426-a772738",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261217052426-a772738",
+      "published_at": "2026-12-17T05:55:35+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ a7727387bff42b050a7803b973893e75adb19255。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261217052426-a772738/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ a7727387bff42b050a7803b973893e75adb19255。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261217052426-a772738/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261217052426-a772738",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3671395284,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261217032503-2210c09",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261217032503-2210c09",
+      "published_at": "2026-12-17T03:41:45+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ 2210c098737189c5a3a90eda228813da216935e5。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261217032503-2210c09/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ 2210c098737189c5a3a90eda228813da216935e5。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261217032503-2210c09/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261217032503-2210c09",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 735508947,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.11.0-canary.20261217124309-de52104",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.11.0-canary.20261217124309-de52104",
+      "published_at": "2026-12-17T13:00:19+00:00",
+      "original_language": "en",
+      "summary_en": "## What's Changed\n* refactor(desktop): move session row and main agent state writes out of the facade into hooks by @liruifengv in https://github.com/MoonshotAI/kimi-code/pull/6498\n* refactor(desktop): move the sidebar and archived session list windows into useSidebarSessionLists by @liruifengv in h",
+      "summary_zh": "## What's Changed\n* refactor(desktop): move session row and main agent state writes out of the facade into hooks by @liruifengv in https://github.com/MoonshotAI/kimi-code/pull/6498\n* refactor(desktop): move the sidebar and archived session list windows into useSidebarSessionLists by @liruifengv in h",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.11.0-canary.20261217124309-de52104",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
