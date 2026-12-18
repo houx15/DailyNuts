@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": 1954977632,
+      "url": "http://arxiv.org/abs/2612.29450v1",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "published_at": "2026-12-17T18:59:59+00:00",
+      "original_language": "en",
+      "summary_en": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present ",
+      "summary_zh": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present ",
+      "source": "arxiv_cs_cl",
+      "title_en": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2226946630,
+      "url": "http://arxiv.org/abs/2612.29424v1",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "published_at": "2026-12-17T18:58:00+00:00",
+      "original_language": "en",
+      "summary_en": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front",
+      "summary_zh": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front",
+      "source": "arxiv_cs_cl",
+      "title_en": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1738004383,
+      "url": "http://arxiv.org/abs/2612.29416v1",
+      "title": "Executable annotations of SAE features",
+      "published_at": "2026-12-17T18:56:59+00:00",
+      "original_language": "en",
+      "summary_en": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\ti",
+      "summary_zh": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\ti",
+      "source": "arxiv_cs_cl",
+      "title_en": "Executable annotations of SAE features",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3610825579,
+      "url": "http://arxiv.org/abs/2612.29415v1",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "published_at": "2026-12-17T18:56:48+00:00",
+      "original_language": "en",
+      "summary_en": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds ",
+      "summary_zh": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds ",
+      "source": "arxiv_cs_cl",
+      "title_en": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1691790304,
+      "url": "http://arxiv.org/abs/2612.29410v1",
+      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+      "published_at": "2026-12-17T18:55:38+00:00",
+      "original_language": "en",
+      "summary_en": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to t",
+      "summary_zh": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to t",
+      "source": "arxiv_cs_cl",
+      "title_en": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2800361600,
+      "url": "https://www.anthropic.com/conjectures",
+      "title": "Introducing Claude Conjectures",
+      "published_at": "2026-12-17T00:00:00",
+      "original_language": "en",
+      "summary_en": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientis",
+      "summary_zh": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientis",
+      "source": "anthropic_research",
+      "title_en": "Introducing Claude Conjectures",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 1477907825,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
+      "title": "QwenLM/qwen-code: Release v0.30.6",
+      "published_at": "2026-12-17T17:30:16+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Clicking or tapping the context-usage ring toggles a pinned popover with View details and View snapshot actions; desktop hover still shows a preview. ([#20565](https://github.com/QwenLM/qwen-code/pull/20565))\n- Settings → Context now shows context.aut",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Clicking or tapping the context-usage ring toggles a pinned popover with View details and View snapshot actions; desktop hover still shows a preview. ([#20565](https://github.com/QwenLM/qwen-code/pull/20565))\n- Settings → Context now shows context.aut",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.30.6",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3732160277,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.57",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.57",
+      "published_at": "2026-12-17T18:34:01+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.6\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.5\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.6\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.5\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.57",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3669521783,
+      "url": "https://github.com/QwenLM/open-computer-use/releases/tag/cua-driver-rs-v0.33.1",
+      "title": "QwenLM/open-computer-use: cua-driver-rs v0.33.1",
+      "published_at": "2026-12-17T12:10:22+00:00",
+      "original_language": "en",
+      "summary_en": "Qwen CUA Driver prebuilt binaries\n(vendored under `packages/cua-driver`).\n\n- **macOS**: codesigned + notarized universal binary + `QwenCuaDriver.app`\n- **Linux**: unsigned (x86_64 + arm64, glibc 2.31 floor)\n- **Windows**: unsigned UIAccess worker + native SDK payload\n  (x86_64 + arm64); deployments ",
+      "summary_zh": "Qwen CUA Driver prebuilt binaries\n(vendored under `packages/cua-driver`).\n\n- **macOS**: codesigned + notarized universal binary + `QwenCuaDriver.app`\n- **Linux**: unsigned (x86_64 + arm64, glibc 2.31 floor)\n- **Windows**: unsigned UIAccess worker + native SDK payload\n  (x86_64 + arm64); deployments ",
+      "source": "qwen_github",
+      "title_en": "QwenLM/open-computer-use: cua-driver-rs v0.33.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1675932219,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261218032515-de6c33a",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261218032515-de6c33a",
+      "published_at": "2026-12-18T03:42:54+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ de6c33abfcffe091e94046c5ea673990e67427a2。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261218032515-de6c33a/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ de6c33abfcffe091e94046c5ea673990e67427a2。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261218032515-de6c33a/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261218032515-de6c33a",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
