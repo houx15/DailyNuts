@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "id": 3015274606,
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "published_at": "2026-12-18T22:05:00",
+      "original_language": "en",
+      "summary_en": "Machine Intelligence",
+      "summary_zh": "Machine Intelligence",
+      "source": "google_research",
+      "title_en": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 1096906980,
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "title": "Mathematical proof discovery with Gemini",
+      "published_at": "2026-12-18T19:40:00",
+      "original_language": "en",
+      "summary_en": "Algorithms & Theory",
+      "summary_zh": "Algorithms & Theory",
+      "source": "google_research",
+      "title_en": "Mathematical proof discovery with Gemini",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 1160753565,
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "published_at": "2026-12-18T16:53:57",
+      "original_language": "en",
+      "summary_en": "Health & Bioscience",
+      "summary_zh": "Health & Bioscience",
+      "source": "google_research",
+      "title_en": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 578770508,
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "published_at": "2026-12-18T00:00:00",
+      "original_language": "en",
+      "summary_en": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "summary_zh": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "source": "anthropic_news",
+      "title_en": "Expanding our safeguards on AI research",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 680344287,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261219032543-6d61b0f",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261219032543-6d61b0f",
+      "published_at": "2026-12-19T04:01:06+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ 6d61b0f3e6826b2b5d8289c4092d0477bb9ebee1。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261219032543-6d61b0f/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ 6d61b0f3e6826b2b5d8289c4092d0477bb9ebee1。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261219032543-6d61b0f/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261219032543-6d61b0f",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}

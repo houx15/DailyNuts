@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-19",
+  "headline_en": "5 items collected today",
+  "lede_en": "5 items collected today.",
+  "sections_en": [],
+  "top_picks": [
+    3015274606,
+    1096906980,
+    1160753565
+  ],
+  "item_count": 5,
+  "source_breakdown": {
+    "google_research": 3,
+    "anthropic_news": 1,
+    "moonshot_github": 1
+  },
+  "generated_at": "2026-12-19T13:46:41.093995Z",
+  "headline_zh": "今日共采集 5 项内容",
+  "lede_zh": "今日共采集 5 项内容。",
+  "sections_zh": []
+}
