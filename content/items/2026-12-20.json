@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "id": 1927783589,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.58",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.58",
+      "published_at": "2026-12-20T00:09:15+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.8\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.6\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.8\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.6\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.58",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 373373899,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+      "title": "QwenLM/qwen-code: Release v0.30.8",
+      "published_at": "2026-12-19T23:28:41+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Known Issues\n\n> [!WARNING]\n> **0.30.8 is missing the Managed runtime release assets.** Running `qwen serve --managed` on this version cannot download `qwen-managed-agent-server-0.30.8.jar` (both mirrors return HTTP 403/404). The runtime release workflow failed befo",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Known Issues\n\n> [!WARNING]\n> **0.30.8 is missing the Managed runtime release assets.** Running `qwen serve --managed` on this version cannot download `qwen-managed-agent-server-0.30.8.jar` (both mirrors return HTTP 403/404). The runtime release workflow failed befo",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.30.8",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3461852363,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6-nightly.20261219.ae885622",
+      "title": "QwenLM/qwen-code: Release v0.30.6-nightly.20261219.ae885622",
+      "published_at": "2026-12-19T22:01:16+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.30.6-nightly.20261219.ae885622 -->\n\n## What's Changed\n* fix(managed-agent): settle historical external bindings safely by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/18023\n* fix(managed-agent): admit se",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.30.6-nightly.20261219.ae885622 -->\n\n## What's Changed\n* fix(managed-agent): settle historical external bindings safely by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/18023\n* fix(managed-agent): admit se",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.30.6-nightly.20261219.ae885622",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2966102023,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.8",
+      "title": "QwenLM/qwen-code: Qwen Code Desktop v0.30.8",
+      "published_at": "2026-12-20T00:37:24+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at da24bb77176dd79904ab256829dacef7684ef1a2 -->\n\n## What's Changed\n* fix(managed-agent): settle historical external bindings safely by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/18023\n* fix(managed-agent): admit ses",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at da24bb77176dd79904ab256829dacef7684ef1a2 -->\n\n## What's Changed\n* fix(managed-agent): settle historical external bindings safely by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/18023\n* fix(managed-agent): admit ses",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Desktop v0.30.8",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2090945433,
+      "url": "https://github.com/Tencent-Hunyuan/MovieRoll/releases/tag/v0.2.0",
+      "title": "Tencent-Hunyuan/MovieRoll: MovieRoll v0.2.0 — Consumer GPU Support (8 GB+) & Inference Acceleration",
+      "published_at": "2026-12-20T02:30:20+00:00",
+      "original_language": "en",
+      "summary_en": "## Highlights\r\n- **8 GB+ Consumer GPU Support (`MovieRoll-Distilled` T2V & I2V)**: Automatic VRAM tiering (`--vram-mode auto|8gb|12gb|16gb|24gb|32gb|off`) supporting full 1-minute (1,441-frame, 864×480 @ 24 fps) generation down to **7.13 GiB peak VRAM** without spatial tiling.\r\n- **BF16 Lossless Fas",
+      "summary_zh": "## Highlights\r\n- **8 GB+ Consumer GPU Support (`MovieRoll-Distilled` T2V & I2V)**: Automatic VRAM tiering (`--vram-mode auto|8gb|12gb|16gb|24gb|32gb|off`) supporting full 1-minute (1,441-frame, 864×480 @ 24 fps) generation down to **7.13 GiB peak VRAM** without spatial tiling.\r\n- **BF16 Lossless Fas",
+      "source": "hunyuan_github",
+      "title_en": "Tencent-Hunyuan/MovieRoll: MovieRoll v0.2.0 — Consumer GPU Support (8 GB+) & Inference Acceleration",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3183327214,
+      "url": "https://github.com/Tencent-Hunyuan/MovieRoll/releases/tag/v0.1.0",
+      "title": "Tencent-Hunyuan/MovieRoll: MovieRoll v0.1.0 — Initial Release",
+      "published_at": "2026-12-20T02:29:12+00:00",
+      "original_language": "en",
+      "summary_en": "## Highlights\r\n- Initial open-source release of **MovieRoll**, a systematic framework for rolling out long-form videos.\r\n- **Inference**: Base (50-step with AnnealCFG) and Distilled (5-step) rolling video generation for T2V & I2V, supporting single-event and multi-event prompts.\r\n- **Training**: Fou",
+      "summary_zh": "## Highlights\r\n- Initial open-source release of **MovieRoll**, a systematic framework for rolling out long-form videos.\r\n- **Inference**: Base (50-step with AnnealCFG) and Distilled (5-step) rolling video generation for T2V & I2V, supporting single-event and multi-event prompts.\r\n- **Training**: Fou",
+      "source": "hunyuan_github",
+      "title_en": "Tencent-Hunyuan/MovieRoll: MovieRoll v0.1.0 — Initial Release",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
