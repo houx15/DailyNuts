@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "id": 4231431305,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "title": "QwenLM/qwen-code: Release v0.30.9",
+      "published_at": "2026-12-20T18:54:24+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- AOT installs now run JavaScript workers with the bundled interpreter, keep CLI relaunches on the compiled app, and report a missing interpreter instead of recursing. ([#21495](https://github.com/QwenLM/qwen-code/pull/21495))\n- qwen serve now supports ",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- AOT installs now run JavaScript workers with the bundled interpreter, keep CLI relaunches on the compiled app, and report a missing interpreter instead of recursing. ([#21495](https://github.com/QwenLM/qwen-code/pull/21495))\n- qwen serve now supports ",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.30.9",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 42586967,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9-nightly.20261220.15911151",
+      "title": "QwenLM/qwen-code: Release v0.30.9-nightly.20261220.15911151",
+      "published_at": "2026-12-20T21:55:33+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.30.9-nightly.20261220.15911151 -->\n\n## What's Changed\n* fix(serve): dedupe incomplete history report by workspace by @he-yufeng in https://github.com/QwenLM/qwen-code/pull/21362\n* fix(cli): run JavaScript workers w",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.30.9-nightly.20261220.15911151 -->\n\n## What's Changed\n* fix(serve): dedupe incomplete history report by workspace by @he-yufeng in https://github.com/QwenLM/qwen-code/pull/21362\n* fix(cli): run JavaScript workers w",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.30.9-nightly.20261220.15911151",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3953524571,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.59",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.59",
+      "published_at": "2026-12-20T21:26:18+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.9\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.8\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.9\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.8\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.59",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1017959426,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.9",
+      "title": "QwenLM/qwen-code: Qwen Code Desktop v0.30.9",
+      "published_at": "2026-12-20T21:16:18+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at 07cb75e1f5f832789a375628bdbe96a836738a66 -->\n\n## What's Changed\n* fix(serve): dedupe incomplete history report by workspace by @he-yufeng in https://github.com/QwenLM/qwen-code/pull/21362\n* fix(cli): run JavaScript workers wi",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at 07cb75e1f5f832789a375628bdbe96a836738a66 -->\n\n## What's Changed\n* fix(serve): dedupe incomplete history report by workspace by @he-yufeng in https://github.com/QwenLM/qwen-code/pull/21362\n* fix(cli): run JavaScript workers wi",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Desktop v0.30.9",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3792737790,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.2",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.2",
+      "published_at": "2026-12-21T14:10:48+00:00",
+      "original_language": "en",
+      "summary_en": "## 1.7.2\n\n### Patch Changes\n\n- [#6716](https://github.com/MoonshotAI/kimi-code/pull/6716) [`189b313`](https://github.com/MoonshotAI/kimi-code/commit/189b31389f061d0d3dc3f277abec47117f526411) Thanks [@sailist](https://github.com/sailist)! - Fix Anthropic tool-use turns sending redacted thinking back ",
+      "summary_zh": "## 1.7.2\n\n### Patch Changes\n\n- [#6716](https://github.com/MoonshotAI/kimi-code/pull/6716) [`189b313`](https://github.com/MoonshotAI/kimi-code/commit/189b31389f061d0d3dc3f277abec47117f526411) Thanks [@sailist](https://github.com/sailist)! - Fix Anthropic tool-use turns sending redacted thinking back ",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.7.2",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 102398014,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.10.2",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.10.2",
+      "published_at": "2026-12-21T13:53:11+00:00",
+      "original_language": "en",
+      "summary_en": "### Patch Changes\n\n- [#6716](https://github.com/MoonshotAI/kimi-code/pull/6716) [`189b313`](https://github.com/MoonshotAI/kimi-code/commit/189b31389f061d0d3dc3f277abec47117f526411) Thanks [@sailist](https://github.com/sailist)! - Fix Anthropic tool-use turns sending redacted thinking back to the API",
+      "summary_zh": "### Patch Changes\n\n- [#6716](https://github.com/MoonshotAI/kimi-code/pull/6716) [`189b313`](https://github.com/MoonshotAI/kimi-code/commit/189b31389f061d0d3dc3f277abec47117f526411) Thanks [@sailist](https://github.com/sailist)! - Fix Anthropic tool-use turns sending redacted thinking back to the API",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.10.2",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2946573888,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261221144139-41deae3",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261221144139-41deae3",
+      "published_at": "2026-12-21T14:57:05+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ 41deae39a84bb96f02e4837d4feddc564cd96ccf。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261221144139-41deae3/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ 41deae39a84bb96f02e4837d4feddc564cd96ccf。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261221144139-41deae3/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261221144139-41deae3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1822486371,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.11.0-canary.20261221143935-41deae3",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.11.0-canary.20261221143935-41deae3",
+      "published_at": "2026-12-21T14:55:44+00:00",
+      "original_language": "en",
+      "summary_en": "## What's Changed\n* refactor(desktop): move optimistic prompt bookkeeping and the main transcript into hooks by @liruifengv in https://github.com/MoonshotAI/kimi-code/pull/6551\n* refactor(desktop): move the open session's activity and turn state into useSessionActivity by @liruifengv in https://gith",
+      "summary_zh": "## What's Changed\n* refactor(desktop): move optimistic prompt bookkeeping and the main transcript into hooks by @liruifengv in https://github.com/MoonshotAI/kimi-code/pull/6551\n* refactor(desktop): move the open session's activity and turn state into useSessionActivity by @liruifengv in https://gith",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.11.0-canary.20261221143935-41deae3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 517922173,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261221034113-9d2c7ea",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261221034113-9d2c7ea",
+      "published_at": "2026-12-21T03:58:19+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ 9d2c7eaff94cf2a22d519b87e862a2412cb59c0e。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261221034113-9d2c7ea/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ 9d2c7eaff94cf2a22d519b87e862a2412cb59c0e。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261221034113-9d2c7ea/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261221034113-9d2c7ea",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}

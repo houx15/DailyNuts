@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-21",
+  "headline_en": "9 items collected today",
+  "lede_en": "9 items collected today.",
+  "sections_en": [],
+  "top_picks": [
+    4231431305,
+    42586967,
+    3953524571
+  ],
+  "item_count": 9,
+  "source_breakdown": {
+    "qwen_github": 4,
+    "moonshot_github": 5
+  },
+  "generated_at": "2026-12-21T17:28:57.081529Z",
+  "headline_zh": "今日共采集 9 项内容",
+  "lede_zh": "今日共采集 9 项内容。",
+  "sections_zh": []
+}
