@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": 2774544387,
+      "url": "http://arxiv.org/abs/2612.35519v1",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "published_at": "2026-12-21T18:59:27+00:00",
+      "original_language": "en",
+      "summary_en": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show th",
+      "summary_zh": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show th",
+      "source": "arxiv_cs_cl",
+      "title_en": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3152459738,
+      "url": "http://arxiv.org/abs/2612.35509v1",
+      "title": "Signals and Limits of Black-Box Text Watermark Detection",
+      "published_at": "2026-12-21T18:58:36+00:00",
+      "original_language": "en",
+      "summary_en": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a mode",
+      "summary_zh": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a mode",
+      "source": "arxiv_cs_cl",
+      "title_en": "Signals and Limits of Black-Box Text Watermark Detection",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1094965586,
+      "url": "http://arxiv.org/abs/2612.35501v1",
+      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "published_at": "2026-12-21T18:56:08+00:00",
+      "original_language": "en",
+      "summary_en": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component inte",
+      "summary_zh": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component inte",
+      "source": "arxiv_cs_cl",
+      "title_en": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3485139671,
+      "url": "http://arxiv.org/abs/2612.35488v1",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "published_at": "2026-12-21T18:53:11+00:00",
+      "original_language": "en",
+      "summary_en": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch withou",
+      "summary_zh": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch withou",
+      "source": "arxiv_cs_cl",
+      "title_en": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1296255864,
+      "url": "http://arxiv.org/abs/2612.35479v1",
+      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+      "published_at": "2026-12-21T18:50:39+00:00",
+      "original_language": "en",
+      "summary_en": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a frame",
+      "summary_zh": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a frame",
+      "source": "arxiv_cs_cl",
+      "title_en": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1638123010,
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "title": "Sharing our current approach to aligning Claude",
+      "published_at": "2026-12-21T00:00:00",
+      "original_language": "en",
+      "summary_en": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "summary_zh": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "source": "anthropic_research",
+      "title_en": "Sharing our current approach to aligning Claude",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 3034712464,
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "title": "How AI is changing AI research",
+      "published_at": "2026-12-21T00:00:00",
+      "original_language": "en",
+      "summary_en": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+      "summary_zh": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+      "source": "anthropic_research",
+      "title_en": "How AI is changing AI research",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 2408321698,
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "title": "Updating Claude’s constitution",
+      "published_at": "2026-12-21T00:00:00",
+      "original_language": "en",
+      "summary_en": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "summary_zh": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "source": "anthropic_news",
+      "title_en": "Updating Claude’s constitution",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 1819849146,
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "published_at": "2026-12-21T00:00:00",
+      "original_language": "en",
+      "summary_en": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "summary_zh": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "source": "anthropic_news",
+      "title_en": "Piloting a speed limit on AI self-improvement",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 339567475,
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "published_at": "2026-12-21T00:00:00",
+      "original_language": "en",
+      "summary_en": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+      "summary_zh": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+      "source": "anthropic_news",
+      "title_en": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 2314928657,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0",
+      "title": "QwenLM/qwen-code: Release v0.31.0",
+      "published_at": "2026-12-22T05:29:12+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- qwen serve --managed now supports optional MySQL 8+ databases via --managed-db-url and related flags or environment variables, with embedded H2 still the default. ([#21277](https://github.com/QwenLM/qwen-code/pull/21277))\n- qwen channel managed now lo",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- qwen serve --managed now supports optional MySQL 8+ databases via --managed-db-url and related flags or environment variables, with embedded H2 still the default. ([#21277](https://github.com/QwenLM/qwen-code/pull/21277))\n- qwen channel managed now lo",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.31.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3401195914,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.60",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.60",
+      "published_at": "2026-12-22T06:13:22+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.31.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.9\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.31.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.30.9\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.60",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1164898360,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261222081704-f36086c",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261222081704-f36086c",
+      "published_at": "2026-12-22T08:42:10+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ f36086cd81b196f75c5afcbee90434342a6716a4。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261222081704-f36086c/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ f36086cd81b196f75c5afcbee90434342a6716a4。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261222081704-f36086c/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261222081704-f36086c",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2452747198,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261222032348-8306c65",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261222032348-8306c65",
+      "published_at": "2026-12-22T03:39:51+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ 8306c6516e3de12e5e9c0af3820aa512586e98ca。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261222032348-8306c65/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ 8306c6516e3de12e5e9c0af3820aa512586e98ca。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261222032348-8306c65/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261222032348-8306c65",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
