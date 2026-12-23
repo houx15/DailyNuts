@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": 3564315433,
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "published_at": "2026-12-23T15:21:10",
+      "original_language": "en",
+      "summary_en": "General Science",
+      "summary_zh": "General Science",
+      "source": "google_research",
+      "title_en": "Transforming raw NMR spectra into precise molecular structures",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 999525874,
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "published_at": "2026-12-22T15:57:40",
+      "original_language": "en",
+      "summary_en": "Machine Intelligence",
+      "summary_zh": "Machine Intelligence",
+      "source": "google_research",
+      "title_en": "Embedding-free topic discovery in Google Shopping",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 2593666547,
+      "url": "http://arxiv.org/abs/2612.37744v1",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "published_at": "2026-12-22T18:59:11+00:00",
+      "original_language": "en",
+      "summary_en": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruner",
+      "summary_zh": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruner",
+      "source": "arxiv_cs_cl",
+      "title_en": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1288061424,
+      "url": "http://arxiv.org/abs/2612.37731v1",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "published_at": "2026-12-22T18:56:53+00:00",
+      "original_language": "en",
+      "summary_en": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x",
+      "summary_zh": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x",
+      "source": "arxiv_cs_cl",
+      "title_en": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1225898560,
+      "url": "http://arxiv.org/abs/2612.37726v1",
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "published_at": "2026-12-22T18:55:53+00:00",
+      "original_language": "en",
+      "summary_en": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evalu",
+      "summary_zh": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evalu",
+      "source": "arxiv_cs_cl",
+      "title_en": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3043226039,
+      "url": "http://arxiv.org/abs/2612.37697v1",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "published_at": "2026-12-22T18:44:22+00:00",
+      "original_language": "en",
+      "summary_en": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe",
+      "summary_zh": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe",
+      "source": "arxiv_cs_cl",
+      "title_en": "VoxWM: A Self-Evolving Voxel World Model",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3164044998,
+      "url": "http://arxiv.org/abs/2612.37681v1",
+      "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
+      "published_at": "2026-12-22T18:38:49+00:00",
+      "original_language": "en",
+      "summary_en": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to place interacting transmitters directly from the city map, so that a new map nee",
+      "summary_zh": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to place interacting transmitters directly from the city map, so that a new map nee",
+      "source": "arxiv_cs_cl",
+      "title_en": "Learning Conditional and Joint Transmitter Placement from City Maps",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2425893271,
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "published_at": "2026-12-22T00:00:00",
+      "original_language": "en",
+      "summary_en": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) ex",
+      "summary_zh": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) ex",
+      "source": "anthropic_research",
+      "title_en": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 2519937208,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
+      "title": "deepseek-ai/deepseek-harness: v0.4.0-alpha.1",
+      "published_at": "2026-12-23T13:50:08+00:00",
+      "original_language": "en",
+      "summary_en": "[中文](#cn-v0.4.0-alpha.1) | [English](#en-v0.4.0-alpha.1)\n\n<h3 id=\"cn-v0.4.0-alpha.1\">新增功能</h3>\n\n- 新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui\n- 工作区支持配置多个本地目录。 @LegGasai\n\n### 体验优化\n\n- 改进 CUA 键鼠操作，新增鼠标相对位移，并改善系统键鼠授权与目标应用激活机制。 @CreatixChu, @Tuyixiang\n- CUA 在审批、提问或方案评审等待时显示暂停状态，同时新增状态提示胶囊。 ",
+      "summary_zh": "[中文](#cn-v0.4.0-alpha.1) | [English](#en-v0.4.0-alpha.1)\n\n<h3 id=\"cn-v0.4.0-alpha.1\">新增功能</h3>\n\n- 新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui\n- 工作区支持配置多个本地目录。 @LegGasai\n\n### 体验优化\n\n- 改进 CUA 键鼠操作，新增鼠标相对位移，并改善系统键鼠授权与目标应用激活机制。 @CreatixChu, @Tuyixiang\n- CUA 在审批、提问或方案评审等待时显示暂停状态，同时新增状态提示胶囊。 ",
+      "source": "deepseek_github",
+      "title_en": "deepseek-ai/deepseek-harness: v0.4.0-alpha.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1399062149,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5",
+      "title": "deepseek-ai/deepseek-harness: v0.3.0-rc.5",
+      "published_at": "2026-12-23T08:32:45+00:00",
+      "original_language": "en",
+      "summary_en": "[中文](#cn-v0.3.0-rc.5) | [English](#en-v0.3.0-rc.5)\n\n<h3 id=\"cn-v0.3.0-rc.5\">体验优化</h3>\n\n- 优化 pwsh 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令；同时优化前台命令超时转入后台时的状态显示 @mektpoy\n\n<h3 id=\"en-v0.3.0-rc.5\">Improvements</h3>\n\n- Improve pwsh tool parameter compatibility so commands run directly when `description` i",
+      "summary_zh": "[中文](#cn-v0.3.0-rc.5) | [English](#en-v0.3.0-rc.5)\n\n<h3 id=\"cn-v0.3.0-rc.5\">体验优化</h3>\n\n- 优化 pwsh 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令；同时优化前台命令超时转入后台时的状态显示 @mektpoy\n\n<h3 id=\"en-v0.3.0-rc.5\">Improvements</h3>\n\n- Improve pwsh tool parameter compatibility so commands run directly when `description` i",
+      "source": "deepseek_github",
+      "title_en": "deepseek-ai/deepseek-harness: v0.3.0-rc.5",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1497745589,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0-nightly.20261222.d94cbeef",
+      "title": "QwenLM/qwen-code: Release v0.31.0-nightly.20261222.d94cbeef",
+      "published_at": "2026-12-22T22:00:11+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.31.0-nightly.20261222.d94cbeef -->\n\n## What's Changed\n* fix(managed-agent): harden warm worker pool refill atomicity, failure observability, and standby pins by @wenshao in https://github.com/QwenLM/qwen-code/pull/",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.31.0-nightly.20261222.d94cbeef -->\n\n## What's Changed\n* fix(managed-agent): harden warm worker pool refill atomicity, failure observability, and standby pins by @wenshao in https://github.com/QwenLM/qwen-code/pull/",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.31.0-nightly.20261222.d94cbeef",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1707070392,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0",
+      "published_at": "2026-12-23T10:18:33+00:00",
+      "original_language": "en",
+      "summary_en": "## 1.8.0\n\n### Minor Changes\n\n- [#5763](https://github.com/MoonshotAI/kimi-code/pull/5763) [`36a2bc1`](https://github.com/MoonshotAI/kimi-code/commit/36a2bc1f88dd67413aa42383527f4f4f545d1cf2) Thanks [@liruifengv](https://github.com/liruifengv)! - Turn pasted web links into titled pills with built-in ",
+      "summary_zh": "## 1.8.0\n\n### Minor Changes\n\n- [#5763](https://github.com/MoonshotAI/kimi-code/pull/5763) [`36a2bc1`](https://github.com/MoonshotAI/kimi-code/commit/36a2bc1f88dd67413aa42383527f4f4f545d1cf2) Thanks [@liruifengv](https://github.com/liruifengv)! - Turn pasted web links into titled pills with built-in ",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3664466957,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.11.0",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.11.0",
+      "published_at": "2026-12-23T10:10:57+00:00",
+      "original_language": "en",
+      "summary_en": "## 2.11.0\n\n### Minor Changes\n\n- [#6483](https://github.com/MoonshotAI/kimi-code/pull/6483) [`c28a115`](https://github.com/MoonshotAI/kimi-code/commit/c28a1155741855180528a9409fb7f099da1f2a8b) Thanks [@7Sageer](https://github.com/7Sageer)! - Support mid-turn steering in `kimi acp`. ACP editors that d",
+      "summary_zh": "## 2.11.0\n\n### Minor Changes\n\n- [#6483](https://github.com/MoonshotAI/kimi-code/pull/6483) [`c28a115`](https://github.com/MoonshotAI/kimi-code/commit/c28a1155741855180528a9409fb7f099da1f2a8b) Thanks [@7Sageer](https://github.com/7Sageer)! - Support mid-turn steering in `kimi acp`. ACP editors that d",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.11.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 4196990924,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261223053650-fba9543",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261223053650-fba9543",
+      "published_at": "2026-12-23T05:55:26+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ fba95435ca69f5600bdca0d2c790667f2f5c5123。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261223053650-fba9543/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ fba95435ca69f5600bdca0d2c790667f2f5c5123。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261223053650-fba9543/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261223053650-fba9543",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2449660174,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261223032341-80303d3",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261223032341-80303d3",
+      "published_at": "2026-12-23T03:54:25+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.8.0；来源：main @ 80303d36346a42262efa9317f91e48ad23d1751a。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261223032341-80303d3/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.8.0；来源：main @ 80303d36346a42262efa9317f91e48ad23d1751a。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0-canary.20261223032341-80303d3/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.8.0-canary.20261223032341-80303d3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
