@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "id": 3843657870,
+      "url": "http://arxiv.org/abs/2612.39769v1",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "published_at": "2026-12-23T18:59:57+00:00",
+      "original_language": "en",
+      "summary_en": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle",
+      "summary_zh": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle",
+      "source": "arxiv_cs_cl",
+      "title_en": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 979244702,
+      "url": "http://arxiv.org/abs/2612.39768v1",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "published_at": "2026-12-23T18:59:52+00:00",
+      "original_language": "en",
+      "summary_en": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur",
+      "summary_zh": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur",
+      "source": "arxiv_cs_cl",
+      "title_en": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2334686454,
+      "url": "http://arxiv.org/abs/2612.39766v1",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "published_at": "2026-12-23T18:59:41+00:00",
+      "original_language": "en",
+      "summary_en": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance",
+      "summary_zh": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance",
+      "source": "arxiv_cs_cl",
+      "title_en": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 261200775,
+      "url": "http://arxiv.org/abs/2612.39754v1",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "published_at": "2026-12-23T18:58:02+00:00",
+      "original_language": "en",
+      "summary_en": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the servic",
+      "summary_zh": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the servic",
+      "source": "arxiv_cs_cl",
+      "title_en": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2273064026,
+      "url": "http://arxiv.org/abs/2612.39749v1",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "published_at": "2026-12-23T18:56:11+00:00",
+      "original_language": "en",
+      "summary_en": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for c",
+      "summary_zh": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for c",
+      "source": "arxiv_cs_cl",
+      "title_en": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3554508897,
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "title": "Tools for building a golden library for all of mathematics",
+      "published_at": "2026-12-23T00:00:00",
+      "original_language": "en",
+      "summary_en": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+      "summary_zh": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+      "source": "anthropic_research",
+      "title_en": "Tools for building a golden library for all of mathematics",
+      "title_zh": "",
+      "theme": "apps",
+      "categories_en": [
+        "Industry"
+      ],
+      "categories_zh": [
+        "业界"
+      ]
+    },
+    {
+      "id": 471065729,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+      "title": "QwenLM/qwen-code: Release v0.31.1",
+      "published_at": "2026-12-24T08:30:07+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n_See the complete change list below._\n\n## Breaking Changes\n\nNo known breaking changes.\n\n## Complete Change List\n\n### Features\n\n- feat(serve): support --channel in local managed mode via shared managed channel runtime ([#21668](https://github.com/QwenLM/",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n_See the complete change list below._\n\n## Breaking Changes\n\nNo known breaking changes.\n\n## Complete Change List\n\n### Features\n\n- feat(serve): support --channel in local managed mode via shared managed channel runtime ([#21668](https://github.com/QwenLM/",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.31.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 4065041405,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0-nightly.20261224.20d1005c",
+      "title": "QwenLM/qwen-code: Release v0.31.0-nightly.20261224.20d1005c",
+      "published_at": "2026-12-24T03:13:25+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.31.0-nightly.20261224.20d1005c -->\n\n## What's Changed\n* feat(serve): support --channel in local managed mode via shared managed channel runtime by @wenshao in https://github.com/QwenLM/qwen-code/pull/21668\n* feat(a",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.31.0-nightly.20261224.20d1005c -->\n\n## What's Changed\n* feat(serve): support --channel in local managed mode via shared managed channel runtime by @wenshao in https://github.com/QwenLM/qwen-code/pull/21668\n* feat(a",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.31.0-nightly.20261224.20d1005c",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 839770799,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.61",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.61",
+      "published_at": "2026-12-24T12:50:27+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.31.1\n\nSource: latest stable CLI from npm\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.31.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI versi",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.31.1\n\nSource: latest stable CLI from npm\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.31.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI versi",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.61",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3717085581,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.31.1",
+      "title": "QwenLM/qwen-code: Qwen Code Desktop v0.31.1",
+      "published_at": "2026-12-24T12:50:08+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at 05b6e24df5d27da2ea944fdc9322c3fcbc94a483 -->\n\n## What's Changed\n* fix(managed-agent): harden warm worker pool refill atomicity, failure observability, and standby pins by @wenshao in https://github.com/QwenLM/qwen-code/pull/2",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at 05b6e24df5d27da2ea944fdc9322c3fcbc94a483 -->\n\n## What's Changed\n* fix(managed-agent): harden warm worker pool refill atomicity, failure observability, and standby pins by @wenshao in https://github.com/QwenLM/qwen-code/pull/2",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Desktop v0.31.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2459165502,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0-canary.20261224082645-23f733c",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261224082645-23f733c",
+      "published_at": "2026-12-24T08:54:27+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.9.0；来源：main @ 23f733c5a12e3e28fccc855ea038523181d24b83。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261224082645-23f733c/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.9.0；来源：main @ 23f733c5a12e3e28fccc855ea038523181d24b83。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261224082645-23f733c/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261224082645-23f733c",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1996656837,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0-canary.20261224032335-024c2ec",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261224032335-024c2ec",
+      "published_at": "2026-12-24T04:03:15+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.9.0；来源：main @ 024c2ecae8560e660b3dfadb1578e2c87a697605。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261224032335-024c2ec/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.9.0；来源：main @ 024c2ecae8560e660b3dfadb1578e2c87a697605。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261224032335-024c2ec/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261224032335-024c2ec",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 513276254,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.12.0-canary.20261224025742-024c2ec",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.12.0-canary.20261224025742-024c2ec",
+      "published_at": "2026-12-24T03:23:16+00:00",
+      "original_language": "en",
+      "summary_en": "## What's Changed\n* refactor(desktop): share duplicated menu placement, field styles, transitions, storage helpers and browser tool row by @liruifengv in https://github.com/MoonshotAI/kimi-code/pull/6799\n* test: cover web search, scheduled prompts, on-demand tools and other everyday uses by @RealKai",
+      "summary_zh": "## What's Changed\n* refactor(desktop): share duplicated menu placement, field styles, transitions, storage helpers and browser tool row by @liruifengv in https://github.com/MoonshotAI/kimi-code/pull/6799\n* test: cover web search, scheduled prompts, on-demand tools and other everyday uses by @RealKai",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.12.0-canary.20261224025742-024c2ec",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
