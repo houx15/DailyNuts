@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": 1566904086,
+      "url": "http://arxiv.org/abs/2612.41450v1",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "published_at": "2026-12-24T18:59:37+00:00",
+      "original_language": "en",
+      "summary_en": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l",
+      "summary_zh": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l",
+      "source": "arxiv_cs_cl",
+      "title_en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1428466936,
+      "url": "http://arxiv.org/abs/2612.41437v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "published_at": "2026-12-24T18:58:11+00:00",
+      "original_language": "en",
+      "summary_en": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variatio",
+      "summary_zh": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variatio",
+      "source": "arxiv_cs_cl",
+      "title_en": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2868041884,
+      "url": "http://arxiv.org/abs/2612.41435v1",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "published_at": "2026-12-24T18:57:07+00:00",
+      "original_language": "en",
+      "summary_en": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of suc",
+      "summary_zh": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of suc",
+      "source": "arxiv_cs_cl",
+      "title_en": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1321541237,
+      "url": "http://arxiv.org/abs/2612.41432v1",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "published_at": "2026-12-24T18:56:31+00:00",
+      "original_language": "en",
+      "summary_en": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped ",
+      "summary_zh": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped ",
+      "source": "arxiv_cs_cl",
+      "title_en": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 4053623465,
+      "url": "http://arxiv.org/abs/2612.41429v1",
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "published_at": "2026-12-24T18:55:20+00:00",
+      "original_language": "en",
+      "summary_en": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, ",
+      "summary_zh": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, ",
+      "source": "arxiv_cs_cl",
+      "title_en": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 357598007,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1-nightly.20261224.45019275",
+      "title": "QwenLM/qwen-code: Release v0.31.1-nightly.20261224.45019275",
+      "published_at": "2026-12-24T22:02:06+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.31.1-nightly.20261224.45019275 -->\n\n## What's Changed\n* ci(security): separate SDK release builds from publish credentials by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22242\n* test(cli): pin cross-wor",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.31.1-nightly.20261224.45019275 -->\n\n## What's Changed\n* ci(security): separate SDK release builds from publish credentials by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22242\n* test(cli): pin cross-wor",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.31.1-nightly.20261224.45019275",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 321410177,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0-canary.20261224185049-1b73a93",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261224185049-1b73a93",
+      "published_at": "2026-12-24T19:09:28+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.9.0；来源：main @ 1b73a9375bbed05b94b26ba5257190504c17ecea。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261224185049-1b73a93/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.9.0；来源：main @ 1b73a9375bbed05b94b26ba5257190504c17ecea。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261224185049-1b73a93/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261224185049-1b73a93",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
