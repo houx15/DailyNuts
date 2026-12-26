@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "id": 2710329664,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2",
+      "title": "deepseek-ai/deepseek-harness: v0.4.0-alpha.2",
+      "published_at": "2026-12-26T07:14:45+00:00",
+      "original_language": "en",
+      "summary_en": "[中文](#cn-v0.4.0-alpha.2) | [English](#en-v0.4.0-alpha.2)\n\n<h3 id=\"cn-v0.4.0-alpha.2\">新增功能</h3>\n\n- 新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor\n\n### 体验优化\n\n- 改善长会话界面在滚动、输入、输出、切换时的流畅度。 @imccyu\n- 改善插件与连接器推荐卡布局、间距、图标和异常处理。 @Yifffan\n- 聊天文本引用优化引用检测机制，保留正文的 Markdown 格式。 @yudshj\n- 新会话沿用智能体团队协作开关状态。 @",
+      "summary_zh": "[中文](#cn-v0.4.0-alpha.2) | [English](#en-v0.4.0-alpha.2)\n\n<h3 id=\"cn-v0.4.0-alpha.2\">新增功能</h3>\n\n- 新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor\n\n### 体验优化\n\n- 改善长会话界面在滚动、输入、输出、切换时的流畅度。 @imccyu\n- 改善插件与连接器推荐卡布局、间距、图标和异常处理。 @Yifffan\n- 聊天文本引用优化引用检测机制，保留正文的 Markdown 格式。 @yudshj\n- 新会话沿用智能体团队协作开关状态。 @",
+      "source": "deepseek_github",
+      "title_en": "deepseek-ai/deepseek-harness: v0.4.0-alpha.2",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2419961653,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "title": "QwenLM/qwen-code: Release v0.32.0",
+      "published_at": "2026-12-26T07:10:05+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n_See the complete change list below._\n\n## Breaking Changes\n\n- Breaking: Serve no longer copies Skills per turn and runs them from installed paths, preserving relative imports and normal discovery, permissions, and hooks. ([#22323](https://github.com/Qwe",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n_See the complete change list below._\n\n## Breaking Changes\n\n- Breaking: Serve no longer copies Skills per turn and runs them from installed paths, preserving relative imports and normal discovery, permissions, and hooks. ([#22323](https://github.com/Qwe",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.32.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3111500977,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.62",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.62",
+      "published_at": "2026-12-26T07:46:39+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.32.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.31.1\n\nSource: latest stable CLI from npm\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI versi",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.32.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.31.1\n\nSource: latest stable CLI from npm\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI versi",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.62",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2885792157,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0",
+      "title": "QwenLM/qwen-code: Qwen Code Desktop v0.32.0",
+      "published_at": "2026-12-26T07:48:04+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at 7d4842bec52fc7aa13987cc30280516aeef780b4 -->\n\n## What's Changed\n* ci(sdk): gate releases on credential-free integration tests by @wufei-png in https://github.com/QwenLM/qwen-code/pull/18909\n* perf(serve): bound session archiv",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at 7d4842bec52fc7aa13987cc30280516aeef780b4 -->\n\n## What's Changed\n* ci(sdk): gate releases on credential-free integration tests by @wufei-png in https://github.com/QwenLM/qwen-code/pull/18909\n* perf(serve): bound session archiv",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Desktop v0.32.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3356111003,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+      "title": "QwenLM/qwen-code: Qwen Code Bun AOT Preview bun-aot-preview-v0.31.1",
+      "published_at": "2026-12-25T16:06:42+00:00",
+      "original_language": "en",
+      "summary_en": "Opt-in Bun AOT preview archives for **Linux x64 (glibc)**, **Linux arm64 (glibc)**, and **macOS arm64 (Apple Developer ID Hardened Runtime signed and notarized)**, built from `283d97156aa18ffaaf4cd0ee9ac01cd4ac1c1acc` (CLI version `0.31.1`, Bun `1.5.0`).\n\nThis prerelease uses an isolated `bun-aot-pr",
+      "summary_zh": "Opt-in Bun AOT preview archives for **Linux x64 (glibc)**, **Linux arm64 (glibc)**, and **macOS arm64 (Apple Developer ID Hardened Runtime signed and notarized)**, built from `283d97156aa18ffaaf4cd0ee9ac01cd4ac1c1acc` (CLI version `0.31.1`, Bun `1.5.0`).\n\nThis prerelease uses an isolated `bun-aot-pr",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Bun AOT Preview bun-aot-preview-v0.31.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 555755665,
+      "url": "https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hydenovo-weights",
+      "title": "Tencent-Hunyuan/Hyra-results: HyDeNovo-1.0 weights",
+      "published_at": "2026-12-26T05:19:53+00:00",
+      "original_language": "en",
+      "summary_en": "Sanitized safetensors release weights for **HyDeNovo-1.0** (`AI4Science/hydenovo/`).\n\n| File | Size | SHA-256 | Contents |\n|---|---:|---|---|\n| `flow.safetensors` | 427,642,952 B | `acb2e545e3c0b3f753223c6dd3ad1315ed7d9cfb2477ad460ab24358c7ce921f` | NM2-PairFormer flow trunk (591 BF16 tensors, 213,7",
+      "summary_zh": "Sanitized safetensors release weights for **HyDeNovo-1.0** (`AI4Science/hydenovo/`).\n\n| File | Size | SHA-256 | Contents |\n|---|---:|---|---|\n| `flow.safetensors` | 427,642,952 B | `acb2e545e3c0b3f753223c6dd3ad1315ed7d9cfb2477ad460ab24358c7ce921f` | NM2-PairFormer flow trunk (591 BF16 tensors, 213,7",
+      "source": "hunyuan_github",
+      "title_en": "Tencent-Hunyuan/Hyra-results: HyDeNovo-1.0 weights",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1569028535,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0-canary.20261225211823-be117e0",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261225211823-be117e0",
+      "published_at": "2026-12-25T21:49:00+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.9.0；来源：main @ be117e0749991bbda08cd27f0ea8cb9b3916b32b。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261225211823-be117e0/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.9.0；来源：main @ be117e0749991bbda08cd27f0ea8cb9b3916b32b。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261225211823-be117e0/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261225211823-be117e0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
