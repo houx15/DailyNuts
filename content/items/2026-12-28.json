@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "id": 2762602530,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "title": "QwenLM/qwen-code: Release v0.33.1",
+      "published_at": "2026-12-28T03:28:24+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n_See the complete change list below._\n\n## Breaking Changes\n\nNo known breaking changes.\n\n## Complete Change List\n\n### Features\n\n- Provider sign-in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by e",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n_See the complete change list below._\n\n## Breaking Changes\n\nNo known breaking changes.\n\n## Complete Change List\n\n### Features\n\n- Provider sign-in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by e",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.33.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3998914951,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.63",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.63",
+      "published_at": "2026-12-28T04:10:08+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.33.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.32.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.33.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.32.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.63",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2760549403,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1",
+      "title": "QwenLM/qwen-code: Qwen Code Desktop v0.33.1",
+      "published_at": "2026-12-28T04:07:45+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at ea451e9a4d78835b7e04b0a1653037cbdb75519f -->\n\n## What's Changed\n* test(serve): pin conflict recovery classification for member send_message funnel by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22549\n* test(manage",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at ea451e9a4d78835b7e04b0a1653037cbdb75519f -->\n\n## What's Changed\n* test(serve): pin conflict recovery classification for member send_message funnel by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22549\n* test(manage",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Desktop v0.33.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2533535842,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.32.0",
+      "title": "QwenLM/qwen-code: Qwen Code Bun AOT Preview bun-aot-preview-v0.32.0",
+      "published_at": "2026-12-28T08:51:32+00:00",
+      "original_language": "en",
+      "summary_en": "Opt-in Linux x64 (glibc), Linux arm64 (glibc), macOS arm64 (signed and notarized) Bun AOT preview archive(s) built from `56d07bcd2ad05d91a1325185e961ba5263ef2f6c` (CLI version `0.32.0`).\n\nThis prerelease uses an isolated `bun-aot-preview-v*` tag and does not replace or affect npm, classic Node.js st",
+      "summary_zh": "Opt-in Linux x64 (glibc), Linux arm64 (glibc), macOS arm64 (signed and notarized) Bun AOT preview archive(s) built from `56d07bcd2ad05d91a1325185e961ba5263ef2f6c` (CLI version `0.32.0`).\n\nThis prerelease uses an isolated `bun-aot-preview-v*` tag and does not replace or affect npm, classic Node.js st",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Bun AOT Preview bun-aot-preview-v0.32.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3766329774,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+      "title": "QwenLM/qwen-code: Release v0.32.0-nightly.20261227.86ebe1c4",
+      "published_at": "2026-12-27T22:03:57+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.32.0-nightly.20261227.86ebe1c4 -->\n\n## What's Changed\n* test(serve): pin conflict recovery classification for member send_message funnel by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22549\n* test(manag",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.32.0-nightly.20261227.86ebe1c4 -->\n\n## What's Changed\n* test(serve): pin conflict recovery classification for member send_message funnel by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22549\n* test(manag",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.32.0-nightly.20261227.86ebe1c4",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2922373418,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0-canary.20261228085019-2019fa3",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261228085019-2019fa3",
+      "published_at": "2026-12-28T10:01:27+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.9.0；来源：main @ 2019fa3ee8ba03b749168ad4a48cf0724a1369a4。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261228085019-2019fa3/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.9.0；来源：main @ 2019fa3ee8ba03b749168ad4a48cf0724a1369a4。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261228085019-2019fa3/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261228085019-2019fa3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1754142018,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.12.0-canary.20261228085056-2019fa3",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.12.0-canary.20261228085056-2019fa3",
+      "published_at": "2026-12-28T10:00:11+00:00",
+      "original_language": "en",
+      "summary_en": "## What's Changed\n* feat(desktop): support PR preview on Preview builds by @kimi-agent-bot in https://github.com/MoonshotAI/kimi-code/pull/7256\n* fix(desktop): keep model menu open across window resize and close-reopen races by @kimi-agent-bot in https://github.com/MoonshotAI/kimi-code/pull/7207\n* f",
+      "summary_zh": "## What's Changed\n* feat(desktop): support PR preview on Preview builds by @kimi-agent-bot in https://github.com/MoonshotAI/kimi-code/pull/7256\n* fix(desktop): keep model menu open across window resize and close-reopen races by @kimi-agent-bot in https://github.com/MoonshotAI/kimi-code/pull/7207\n* f",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.12.0-canary.20261228085056-2019fa3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3389551920,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0-canary.20261228022356-fb475a2",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261228022356-fb475a2",
+      "published_at": "2026-12-28T02:41:12+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.9.0；来源：main @ fb475a228d6f83b333fd29678214f2ecd5136bb2。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261228022356-fb475a2/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.9.0；来源：main @ fb475a228d6f83b333fd29678214f2ecd5136bb2。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261228022356-fb475a2/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261228022356-fb475a2",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
