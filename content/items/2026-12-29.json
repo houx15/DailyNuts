@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": 432529435,
+      "url": "http://arxiv.org/abs/2612.45391v1",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "published_at": "2026-12-28T18:59:43+00:00",
+      "original_language": "en",
+      "summary_en": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specif",
+      "summary_zh": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specif",
+      "source": "arxiv_cs_cl",
+      "title_en": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3753268506,
+      "url": "http://arxiv.org/abs/2612.45387v1",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "published_at": "2026-12-28T18:59:09+00:00",
+      "original_language": "en",
+      "summary_en": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies tha",
+      "summary_zh": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies tha",
+      "source": "arxiv_cs_cl",
+      "title_en": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1320001887,
+      "url": "http://arxiv.org/abs/2612.45376v1",
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "published_at": "2026-12-28T18:56:44+00:00",
+      "original_language": "en",
+      "summary_en": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses in",
+      "summary_zh": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses in",
+      "source": "arxiv_cs_cl",
+      "title_en": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1158638479,
+      "url": "http://arxiv.org/abs/2612.45373v1",
+      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "published_at": "2026-12-28T18:56:11+00:00",
+      "original_language": "en",
+      "summary_en": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger ",
+      "summary_zh": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger ",
+      "source": "arxiv_cs_cl",
+      "title_en": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3681685029,
+      "url": "http://arxiv.org/abs/2612.45359v1",
+      "title": "A predictive framework for non-stationary change-point detection",
+      "published_at": "2026-12-28T18:49:54+00:00",
+      "original_language": "en",
+      "summary_en": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation. For each candidate change point, the detector maintains a separate predictor based on either",
+      "summary_zh": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation. For each candidate change point, the detector maintains a separate predictor based on either",
+      "source": "arxiv_cs_cl",
+      "title_en": "A predictive framework for non-stationary change-point detection",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1917083329,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1",
+      "title": "deepseek-ai/deepseek-harness: v0.4.1-alpha.1",
+      "published_at": "2026-12-29T13:06:03+00:00",
+      "original_language": "en",
+      "summary_en": "[中文](#cn-v0.4.1-alpha.1) | [English](#en-v0.4.1-alpha.1)\r\n\r\n<h3 id=\"cn-v0.4.1-alpha.1\">新增功能</h3>\r\n\r\n- 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang\r\n- 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui\r\n\r\n### 体验优化\r\n\r\n- 对话 Markdown 排版提升短回复可读性，收紧标题、链接与段落间距，改进嵌套列表缩进。 @xlubai\r\n- 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。",
+      "summary_zh": "[中文](#cn-v0.4.1-alpha.1) | [English](#en-v0.4.1-alpha.1)\r\n\r\n<h3 id=\"cn-v0.4.1-alpha.1\">新增功能</h3>\r\n\r\n- 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang\r\n- 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui\r\n\r\n### 体验优化\r\n\r\n- 对话 Markdown 排版提升短回复可读性，收紧标题、链接与段落间距，改进嵌套列表缩进。 @xlubai\r\n- 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。",
+      "source": "deepseek_github",
+      "title_en": "deepseek-ai/deepseek-harness: v0.4.1-alpha.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 996799862,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.2",
+      "title": "deepseek-ai/deepseek-harness: v0.4.0-rc.2",
+      "published_at": "2026-12-29T11:27:05+00:00",
+      "original_language": "en",
+      "summary_en": "[中文](#cn-v0.4.0-rc.2) | [English](#en-v0.4.0-rc.2)\n\n<h3 id=\"cn-v0.4.0-rc.2\">问题修复</h3>\n\n- write、apply_patch 等工具新建文件操作改为使用 0644 权限代替原有造成读取限制的 0600 权限。 @tianyicui\n- 修复已结束、手动停止的轮次在特定结果下可能不显示分叉按钮的问题。 @liukx0205\n\n<h3 id=\"en-v0.4.0-rc.2\">Bug Fixes</h3>\n\n- New files created via write, apply_patch, and simil",
+      "summary_zh": "[中文](#cn-v0.4.0-rc.2) | [English](#en-v0.4.0-rc.2)\n\n<h3 id=\"cn-v0.4.0-rc.2\">问题修复</h3>\n\n- write、apply_patch 等工具新建文件操作改为使用 0644 权限代替原有造成读取限制的 0600 权限。 @tianyicui\n- 修复已结束、手动停止的轮次在特定结果下可能不显示分叉按钮的问题。 @liukx0205\n\n<h3 id=\"en-v0.4.0-rc.2\">Bug Fixes</h3>\n\n- New files created via write, apply_patch, and simil",
+      "source": "deepseek_github",
+      "title_en": "deepseek-ai/deepseek-harness: v0.4.0-rc.2",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1098496160,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.1-preview.0",
+      "title": "QwenLM/qwen-code: Release v0.34.1-preview.0",
+      "published_at": "2026-12-29T07:47:43+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.34.1-preview.0 -->\n\n## What's Changed\n* test(serve): deflake readonly-diagnosis forbidden-tool process timeouts by @qwen-code-dev-bot in https://github.com/QwenLM/qwen-code/pull/22981\n* feat(managed-agent): bring a",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.34.1-preview.0 -->\n\n## What's Changed\n* test(serve): deflake readonly-diagnosis forbidden-tool process timeouts by @qwen-code-dev-bot in https://github.com/QwenLM/qwen-code/pull/22981\n* feat(managed-agent): bring a",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.34.1-preview.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1961726680,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.64",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.64",
+      "published_at": "2026-12-29T01:35:33+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.34.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.33.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.34.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.33.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.64",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1712358282,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "title": "QwenLM/qwen-code: Release v0.34.0",
+      "published_at": "2026-12-29T01:00:39+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n_See the complete change list below._\n\n## Breaking Changes\n\nNo known breaking changes.\n\n## Complete Change List\n\n### Features\n\n- feat(serve): let create_sub_session specify reasoning effort ([#22558](https://github.com/QwenLM/qwen-code/pull/22558)) by @",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n_See the complete change list below._\n\n## Breaking Changes\n\nNo known breaking changes.\n\n## Complete Change List\n\n### Features\n\n- feat(serve): let create_sub_session specify reasoning effort ([#22558](https://github.com/QwenLM/qwen-code/pull/22558)) by @",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.34.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2265612606,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261228.ee82e1d0",
+      "title": "QwenLM/qwen-code: Release v0.32.0-nightly.20261228.ee82e1d0",
+      "published_at": "2026-12-28T22:07:27+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.32.0-nightly.20261228.ee82e1d0 -->\n\n## What's Changed\n* test(managed-agent): gate FG8c held-Runtime backfill across Broker restart by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22801\n* feat(serve): let",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.32.0-nightly.20261228.ee82e1d0 -->\n\n## What's Changed\n* test(managed-agent): gate FG8c held-Runtime backfill across Broker restart by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22801\n* feat(serve): let",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.32.0-nightly.20261228.ee82e1d0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3641004112,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0-canary.20261229114131-0f78be8",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261229114131-0f78be8",
+      "published_at": "2026-12-29T12:00:23+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.9.0；来源：main @ 0f78be85b62a94e2bbdfc3a9e5aa2df8231ba022。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261229114131-0f78be8/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.9.0；来源：main @ 0f78be85b62a94e2bbdfc3a9e5aa2df8231ba022。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261229114131-0f78be8/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261229114131-0f78be8",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2429262175,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0-canary.20261229022333-ad911e3",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261229022333-ad911e3",
+      "published_at": "2026-12-29T02:40:58+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.9.0；来源：main @ ad911e31486e695c4ef496067519862e6fd22c2b。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261229022333-ad911e3/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.9.0；来源：main @ ad911e31486e695c4ef496067519862e6fd22c2b。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261229022333-ad911e3/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261229022333-ad911e3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2305445930,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.12.0-canary.20261229020126-ad911e3",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.12.0-canary.20261229020126-ad911e3",
+      "published_at": "2026-12-29T02:18:45+00:00",
+      "original_language": "en",
+      "summary_en": "## What's Changed\n* fix(desktop): polish extensions, MCP authorization, same-name overrides, and connection tests by @liruifengv in https://github.com/MoonshotAI/kimi-code/pull/7194\n* fix(desktop): separate SSH host command link from hint text by @kimi-agent-bot in https://github.com/MoonshotAI/kimi",
+      "summary_zh": "## What's Changed\n* fix(desktop): polish extensions, MCP authorization, same-name overrides, and connection tests by @liruifengv in https://github.com/MoonshotAI/kimi-code/pull/7194\n* fix(desktop): separate SSH host command link from hint text by @kimi-agent-bot in https://github.com/MoonshotAI/kimi",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.12.0-canary.20261229020126-ad911e3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
