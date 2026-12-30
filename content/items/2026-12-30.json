@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": 330222261,
+      "url": "http://arxiv.org/abs/2612.47187v1",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "published_at": "2026-12-29T18:59:37+00:00",
+      "original_language": "en",
+      "summary_en": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations",
+      "summary_zh": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations",
+      "source": "arxiv_cs_cl",
+      "title_en": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 1317215147,
+      "url": "http://arxiv.org/abs/2612.47176v1",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "published_at": "2026-12-29T18:55:38+00:00",
+      "original_language": "en",
+      "summary_en": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule th",
+      "summary_zh": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule th",
+      "source": "arxiv_cs_cl",
+      "title_en": "Toner: Improving Muon and AdamW with Input Geometry",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 611449222,
+      "url": "http://arxiv.org/abs/2612.47173v1",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "published_at": "2026-12-29T18:54:34+00:00",
+      "original_language": "en",
+      "summary_en": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints ",
+      "summary_zh": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints ",
+      "source": "arxiv_cs_cl",
+      "title_en": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2012410873,
+      "url": "http://arxiv.org/abs/2612.47167v1",
+      "title": "Poisson Limits of Bernoulli Bandits",
+      "published_at": "2026-12-29T18:52:23+00:00",
+      "original_language": "en",
+      "summary_en": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized po",
+      "summary_zh": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized po",
+      "source": "arxiv_cs_cl",
+      "title_en": "Poisson Limits of Bernoulli Bandits",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3706669031,
+      "url": "http://arxiv.org/abs/2612.47164v1",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "published_at": "2026-12-29T18:51:40+00:00",
+      "original_language": "en",
+      "summary_en": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0,",
+      "summary_zh": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0,",
+      "source": "arxiv_cs_cl",
+      "title_en": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2497275487,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+      "title": "QwenLM/qwen-code: Release v0.35.0",
+      "published_at": "2026-12-30T05:02:05+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- Adds Runtime resources to Local service status, letting users search, sort, and release idle runtimes individually, by workspace, or across matching pages. ([#22923](https://github.com/QwenLM/qwen-code/pull/22923))\n- Managed Agent sessions now offer S",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- Adds Runtime resources to Local service status, letting users search, sort, and release idle runtimes individually, by workspace, or across matching pages. ([#22923](https://github.com/QwenLM/qwen-code/pull/22923))\n- Managed Agent sessions now offer S",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.35.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 845254316,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0-nightly.20261230.e1193db4",
+      "title": "QwenLM/qwen-code: Release v0.34.0-nightly.20261230.e1193db4",
+      "published_at": "2026-12-30T03:16:16+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.34.0-nightly.20261230.e1193db4 -->\n\n## What's Changed\n* test(serve): deflake readonly-diagnosis forbidden-tool process timeouts by @qwen-code-dev-bot in https://github.com/QwenLM/qwen-code/pull/22981\n* feat(managed",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.34.0-nightly.20261230.e1193db4 -->\n\n## What's Changed\n* test(serve): deflake readonly-diagnosis forbidden-tool process timeouts by @qwen-code-dev-bot in https://github.com/QwenLM/qwen-code/pull/22981\n* feat(managed",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.34.0-nightly.20261230.e1193db4",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 831983922,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.65",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.65",
+      "published_at": "2026-12-30T05:43:12+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.35.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.34.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.35.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.34.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.65",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2888634965,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0",
+      "title": "QwenLM/qwen-code: Qwen Code Desktop v0.35.0",
+      "published_at": "2026-12-30T05:43:32+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at 908bb6258c10274d065f6f9371fbfec7bbbf29e2 -->\n\n## What's Changed\n* test(managed-agent): gate FG8c held-Runtime backfill across Broker restart by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22801\n* feat(serve): let ",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at 908bb6258c10274d065f6f9371fbfec7bbbf29e2 -->\n\n## What's Changed\n* test(managed-agent): gate FG8c held-Runtime backfill across Broker restart by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/22801\n* feat(serve): let ",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Desktop v0.35.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2893694412,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.35.0",
+      "title": "QwenLM/qwen-code: Qwen Code Bun AOT Preview bun-aot-preview-v0.35.0",
+      "published_at": "2026-12-30T12:42:27+00:00",
+      "original_language": "en",
+      "summary_en": "Opt-in Linux x64 (glibc), Linux arm64 (glibc), macOS arm64 (signed and notarized) Bun AOT preview archive(s) built from `40370ac804f404ee8e6bcc88ba2a418ba39ffc80` (CLI version `0.35.0`).\n\nThis prerelease uses an isolated `bun-aot-preview-v*` tag and does not replace or affect npm, classic Node.js st",
+      "summary_zh": "Opt-in Linux x64 (glibc), Linux arm64 (glibc), macOS arm64 (signed and notarized) Bun AOT preview archive(s) built from `40370ac804f404ee8e6bcc88ba2a418ba39ffc80` (CLI version `0.35.0`).\n\nThis prerelease uses an isolated `bun-aot-preview-v*` tag and does not replace or affect npm, classic Node.js st",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Qwen Code Bun AOT Preview bun-aot-preview-v0.35.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1674622727,
+      "url": "https://github.com/QwenLM/open-computer-use/releases/tag/cua-driver-rs-v0.33.3",
+      "title": "QwenLM/open-computer-use: cua-driver-rs v0.33.3",
+      "published_at": "2026-12-29T11:40:35+00:00",
+      "original_language": "en",
+      "summary_en": "Qwen CUA Driver prebuilt binaries\n(vendored under `packages/cua-driver`).\n\n- **macOS**: codesigned + notarized universal binary + `QwenCuaDriver.app`\n- **Linux**: unsigned (x86_64 + arm64, glibc 2.31 floor)\n- **Windows**: unsigned UIAccess worker + native SDK payload\n  (x86_64 + arm64); deployments ",
+      "summary_zh": "Qwen CUA Driver prebuilt binaries\n(vendored under `packages/cua-driver`).\n\n- **macOS**: codesigned + notarized universal binary + `QwenCuaDriver.app`\n- **Linux**: unsigned (x86_64 + arm64, glibc 2.31 floor)\n- **Windows**: unsigned UIAccess worker + native SDK payload\n  (x86_64 + arm64); deployments ",
+      "source": "qwen_github",
+      "title_en": "QwenLM/open-computer-use: cua-driver-rs v0.33.3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3404231255,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0",
+      "published_at": "2026-12-30T11:07:23+00:00",
+      "original_language": "en",
+      "summary_en": "## 1.9.0\n\n### Minor Changes\n\n- [#6377](https://github.com/MoonshotAI/kimi-code/pull/6377) [`383a390`](https://github.com/MoonshotAI/kimi-code/commit/383a390d458c459909b5e07801633d340fd239b5) Thanks [@chengluyu](https://github.com/chengluyu)! - Replace the Changes tab with a read-only review panel th",
+      "summary_zh": "## 1.9.0\n\n### Minor Changes\n\n- [#6377](https://github.com/MoonshotAI/kimi-code/pull/6377) [`383a390`](https://github.com/MoonshotAI/kimi-code/commit/383a390d458c459909b5e07801633d340fd239b5) Thanks [@chengluyu](https://github.com/chengluyu)! - Replace the Changes tab with a read-only review panel th",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1751942862,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.12.0",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.12.0",
+      "published_at": "2026-12-30T11:00:18+00:00",
+      "original_language": "en",
+      "summary_en": "## 2.12.0\n\n### Minor Changes\n\n- [#7291](https://github.com/MoonshotAI/kimi-code/pull/7291) [`eded104`](https://github.com/MoonshotAI/kimi-code/commit/eded104912e07180b289a898ebfb39d7af3d35b7) Thanks [@RealKai42](https://github.com/RealKai42)! - Add `/undo` to `kimi acp`, so a session in an editor ca",
+      "summary_zh": "## 2.12.0\n\n### Minor Changes\n\n- [#7291](https://github.com/MoonshotAI/kimi-code/pull/7291) [`eded104`](https://github.com/MoonshotAI/kimi-code/commit/eded104912e07180b289a898ebfb39d7af3d35b7) Thanks [@RealKai42](https://github.com/RealKai42)! - Add `/undo` to `kimi acp`, so a session in an editor ca",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.12.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 2064949554,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0-canary.20261230022318-cae91a2",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261230022318-cae91a2",
+      "published_at": "2026-12-30T02:42:37+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.9.0；来源：main @ cae91a244eff21342003bc279780a9f709ea0fec。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261230022318-cae91a2/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.9.0；来源：main @ cae91a244eff21342003bc279780a9f709ea0fec。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0-canary.20261230022318-cae91a2/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.9.0-canary.20261230022318-cae91a2",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3302363174,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.12.0-canary.20261230020442-cae91a2",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.12.0-canary.20261230020442-cae91a2",
+      "published_at": "2026-12-30T02:21:32+00:00",
+      "original_language": "en",
+      "summary_en": "## What's Changed\n* fix: keep servers started with & running through a session reload by @RealKai42 in https://github.com/MoonshotAI/kimi-code/pull/7520\n* test(desktop): check which clip is sent after replacing a file by @RealKai42 in https://github.com/MoonshotAI/kimi-code/pull/7525\n* fix(tui): ask",
+      "summary_zh": "## What's Changed\n* fix: keep servers started with & running through a session reload by @RealKai42 in https://github.com/MoonshotAI/kimi-code/pull/7520\n* test(desktop): check which clip is sent after replacing a file by @RealKai42 in https://github.com/MoonshotAI/kimi-code/pull/7525\n* fix(tui): ask",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.12.0-canary.20261230020442-cae91a2",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
