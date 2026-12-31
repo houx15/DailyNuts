@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "id": 3643925166,
+      "url": "http://arxiv.org/abs/2612.49145v1",
+      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+      "published_at": "2026-12-30T18:57:17+00:00",
+      "original_language": "en",
+      "summary_en": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask w",
+      "summary_zh": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask w",
+      "source": "arxiv_cs_cl",
+      "title_en": "Loocas: a skillful small looped neural network for global weather forecasting",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 4006601968,
+      "url": "http://arxiv.org/abs/2612.49141v1",
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "published_at": "2026-12-30T18:57:00+00:00",
+      "original_language": "en",
+      "summary_en": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dyn",
+      "summary_zh": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dyn",
+      "source": "arxiv_cs_cl",
+      "title_en": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 829424898,
+      "url": "http://arxiv.org/abs/2612.49111v1",
+      "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+      "published_at": "2026-12-30T18:50:05+00:00",
+      "original_language": "en",
+      "summary_en": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetti",
+      "summary_zh": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetti",
+      "source": "arxiv_cs_cl",
+      "title_en": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2972061987,
+      "url": "http://arxiv.org/abs/2612.49102v1",
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "published_at": "2026-12-30T18:47:00+00:00",
+      "original_language": "en",
+      "summary_en": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three sa",
+      "summary_zh": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three sa",
+      "source": "arxiv_cs_cl",
+      "title_en": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2458377767,
+      "url": "http://arxiv.org/abs/2612.49083v1",
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "published_at": "2026-12-30T18:41:28+00:00",
+      "original_language": "en",
+      "summary_en": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, b",
+      "summary_zh": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, b",
+      "source": "arxiv_cs_cl",
+      "title_en": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 2298912227,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.66",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.66",
+      "published_at": "2026-12-31T02:12:05+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.35.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.35.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.35.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.35.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.66",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 656200874,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "title": "QwenLM/qwen-code: Release v0.35.1",
+      "published_at": "2026-12-31T01:38:11+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- TypeScript and Python SDKs now default stream-JSON sessions to Ask Permissions on supporting CLIs, with explicit modes and settings still taking precedence. ([#23178](https://github.com/QwenLM/qwen-code/pull/23178))\n- The local daemon can now schedule",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- TypeScript and Python SDKs now default stream-JSON sessions to Ask Permissions on supporting CLIs, with explicit modes and settings still taking precedence. ([#23178](https://github.com/QwenLM/qwen-code/pull/23178))\n- The local daemon can now schedule",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.35.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1449299910,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0-nightly.20261230.f36ce0fa",
+      "title": "QwenLM/qwen-code: Release v0.35.0-nightly.20261230.f36ce0fa",
+      "published_at": "2026-12-30T22:04:49+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.35.0-nightly.20261230.f36ce0fa -->\n\n## What's Changed\n* refactor(acp-bridge): Type the skill, extension, hook and memory messages of the ACP protocol by @qqqys in https://github.com/QwenLM/qwen-code/pull/23189\n* ci",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.35.0-nightly.20261230.f36ce0fa -->\n\n## What's Changed\n* refactor(acp-bridge): Type the skill, extension, hook and memory messages of the ACP protocol by @qqqys in https://github.com/QwenLM/qwen-code/pull/23189\n* ci",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.35.0-nightly.20261230.f36ce0fa",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3847360629,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.10.0-canary.20261231080215-ff24440",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.10.0-canary.20261231080215-ff24440",
+      "published_at": "2026-12-31T08:22:09+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.10.0；来源：main @ ff244407ade48d601643f287ee2ef0298256b99e。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.10.0-canary.20261231080215-ff24440/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.10.0；来源：main @ ff244407ade48d601643f287ee2ef0298256b99e。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.10.0-canary.20261231080215-ff24440/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.10.0-canary.20261231080215-ff24440",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 646391832,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.13.0-canary.20261231082046-fc88f7d",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.13.0-canary.20261231082046-fc88f7d",
+      "published_at": "2026-12-31T08:39:55+00:00",
+      "original_language": "en",
+      "summary_en": "## What's Changed\n* feat(agent-core-v2): batch tool update reminders into a single message by @sailist in https://github.com/MoonshotAI/kimi-code/pull/7686\n* fix(agent-core-v2): store uploaded file metadata in first-line JSON headers by @kimi-agent-bot in https://github.com/MoonshotAI/kimi-code/pull",
+      "summary_zh": "## What's Changed\n* feat(agent-core-v2): batch tool update reminders into a single message by @sailist in https://github.com/MoonshotAI/kimi-code/pull/7686\n* fix(agent-core-v2): store uploaded file metadata in first-line JSON headers by @kimi-agent-bot in https://github.com/MoonshotAI/kimi-code/pull",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.13.0-canary.20261231082046-fc88f7d",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
