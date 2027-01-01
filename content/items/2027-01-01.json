@@ -1,0 +1,214 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "id": 2032160064,
+      "url": "http://arxiv.org/abs/2612.51184v1",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "published_at": "2026-12-31T18:57:20+00:00",
+      "original_language": "en",
+      "summary_en": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation",
+      "summary_zh": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation",
+      "source": "arxiv_cs_cl",
+      "title_en": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 13226015,
+      "url": "http://arxiv.org/abs/2612.51130v1",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "published_at": "2026-12-31T18:45:25+00:00",
+      "original_language": "en",
+      "summary_en": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable tra",
+      "summary_zh": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable tra",
+      "source": "arxiv_cs_cl",
+      "title_en": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 4046017331,
+      "url": "http://arxiv.org/abs/2612.51122v1",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "published_at": "2026-12-31T18:42:34+00:00",
+      "original_language": "en",
+      "summary_en": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two",
+      "summary_zh": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two",
+      "source": "arxiv_cs_cl",
+      "title_en": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3626250073,
+      "url": "http://arxiv.org/abs/2612.51117v1",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "published_at": "2026-12-31T18:41:19+00:00",
+      "original_language": "en",
+      "summary_en": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accurac",
+      "summary_zh": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accurac",
+      "source": "arxiv_cs_cl",
+      "title_en": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 3912052145,
+      "url": "http://arxiv.org/abs/2612.51114v1",
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "published_at": "2026-12-31T18:39:54+00:00",
+      "original_language": "en",
+      "summary_en": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patien",
+      "summary_zh": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patien",
+      "source": "arxiv_cs_cl",
+      "title_en": "Modeling Longitudinal Patient States with an EHR World Model",
+      "title_zh": "",
+      "theme": "arch",
+      "categories_en": [
+        "Research"
+      ],
+      "categories_zh": [
+        "研究"
+      ]
+    },
+    {
+      "id": 4620829,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2",
+      "title": "deepseek-ai/deepseek-harness: v0.4.1-alpha.2",
+      "published_at": "2027-01-01T09:59:37+00:00",
+      "original_language": "en",
+      "summary_en": "[中文](#cn-v0.4.1-alpha.2) | [English](#en-v0.4.1-alpha.2)\n\n<h3 id=\"cn-v0.4.1-alpha.2\">新增功能</h3>\n\n- 网页搜索支持以文搜图和以图搜图，并在搜索结果中展示略缩图。 @LegGasai\n- 新增会话删除功能，同时清理关联子代理、侧边对话及定时任务。 @sjw1231\n- 新增侧栏文件编辑及保存功能（仅 UTF-8 编码）。 @yudshj\n\n### 体验优化\n\n- 输入框针对长草稿场景支持展开与收起带高度过渡，并适配移动端键盘。 @xlubai\n\n### 问题修复\n\n- 修复 MCP 服务器使用说明超过长",
+      "summary_zh": "[中文](#cn-v0.4.1-alpha.2) | [English](#en-v0.4.1-alpha.2)\n\n<h3 id=\"cn-v0.4.1-alpha.2\">新增功能</h3>\n\n- 网页搜索支持以文搜图和以图搜图，并在搜索结果中展示略缩图。 @LegGasai\n- 新增会话删除功能，同时清理关联子代理、侧边对话及定时任务。 @sjw1231\n- 新增侧栏文件编辑及保存功能（仅 UTF-8 编码）。 @yudshj\n\n### 体验优化\n\n- 输入框针对长草稿场景支持展开与收起带高度过渡，并适配移动端键盘。 @xlubai\n\n### 问题修复\n\n- 修复 MCP 服务器使用说明超过长",
+      "source": "deepseek_github",
+      "title_en": "deepseek-ai/deepseek-harness: v0.4.1-alpha.2",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3842794617,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+      "title": "QwenLM/qwen-code: Release v0.36.0",
+      "published_at": "2027-01-01T07:03:35+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- Managed sessions show \"Waiting for workspace access\" with elapsed time when a tool retries a busy workspace mount, without creating a running tool row. ([#23352](https://github.com/QwenLM/qwen-code/pull/23352), [#23518](https://github.com/QwenLM/qwen-",
+      "summary_zh": "<!-- qwen-release-notes:v1 -->\n\n## Highlights\n\n- Managed sessions show \"Waiting for workspace access\" with elapsed time when a tool retries a busy workspace mount, without creating a running tool row. ([#23352](https://github.com/QwenLM/qwen-code/pull/23352), [#23518](https://github.com/QwenLM/qwen-",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.36.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3504504912,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1-nightly.20270101.c0e750e1",
+      "title": "QwenLM/qwen-code: Release v0.35.1-nightly.20270101.c0e750e1",
+      "published_at": "2027-01-01T04:17:23+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.35.1-nightly.20270101.c0e750e1 -->\n\n## What's Changed\n* feat(managed): Show when a tool is waiting for workspace access by @wenshao in https://github.com/QwenLM/qwen-code/pull/23352\n* docs(managed): Clarify JVM rep",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.35.1-nightly.20270101.c0e750e1 -->\n\n## What's Changed\n* feat(managed): Show when a tool is waiting for workspace access by @wenshao in https://github.com/QwenLM/qwen-code/pull/23352\n* docs(managed): Clarify JVM rep",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.35.1-nightly.20270101.c0e750e1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1303488025,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.67",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.67",
+      "published_at": "2027-01-01T07:37:22+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.36.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.35.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.36.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.35.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.67",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1134354663,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.10.0-canary.20270101022417-cfff8cf",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.10.0-canary.20270101022417-cfff8cf",
+      "published_at": "2027-01-01T02:43:11+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.10.0；来源：main @ cfff8cf097c7d4167a3bdcb172011601044fa6d2。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.10.0-canary.20270101022417-cfff8cf/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.10.0；来源：main @ cfff8cf097c7d4167a3bdcb172011601044fa6d2。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.10.0-canary.20270101022417-cfff8cf/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.10.0-canary.20270101022417-cfff8cf",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3248523754,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.13.0-canary.20270101020716-cfff8cf",
+      "title": "MoonshotAI/kimi-code: Kimi Code CLI 2.13.0-canary.20270101020716-cfff8cf",
+      "published_at": "2027-01-01T02:26:36+00:00",
+      "original_language": "en",
+      "summary_en": "## What's Changed\n* refactor(agent-core-v2): move system prompt, permission, agent profile, and file tools into features by @sailist in https://github.com/MoonshotAI/kimi-code/pull/7695\n* ci: run the two-client scenarios when the KAP operations change by @RealKai42 in https://github.com/MoonshotAI/k",
+      "summary_zh": "## What's Changed\n* refactor(agent-core-v2): move system prompt, permission, agent profile, and file tools into features by @sailist in https://github.com/MoonshotAI/kimi-code/pull/7695\n* ci: run the two-client scenarios when the KAP operations change by @RealKai42 in https://github.com/MoonshotAI/k",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code CLI 2.13.0-canary.20270101020716-cfff8cf",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
