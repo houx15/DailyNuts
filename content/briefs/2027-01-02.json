@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-02",
+  "headline_en": "5 items collected today",
+  "lede_en": "5 items collected today.",
+  "sections_en": [],
+  "top_picks": [
+    1528255329,
+    1530351934,
+    654683946
+  ],
+  "item_count": 5,
+  "source_breakdown": {
+    "qwen_github": 4,
+    "moonshot_github": 1
+  },
+  "generated_at": "2027-01-02T15:00:48.695412Z",
+  "headline_zh": "今日共采集 5 项内容",
+  "lede_zh": "今日共采集 5 项内容。",
+  "sections_zh": []
+}

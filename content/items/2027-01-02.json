@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "id": 1528255329,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+      "title": "QwenLM/qwen-code: Release v0.36.1",
+      "published_at": "2027-01-02T04:35:10+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Artifacts now queries the selected Managed workspace and clearly discloses local daemon scope and fallback reasons when Managed artifacts are unavailable. ([#23616](https://github.com/QwenLM/qwen-code/pull/23616))\n- Managed drafts preserve worktree is",
+      "summary_zh": "<!-- qwen-release-notes:v2 -->\n\n## Highlights\n\n- Artifacts now queries the selected Managed workspace and clearly discloses local daemon scope and fallback reasons when Managed artifacts are unavailable. ([#23616](https://github.com/QwenLM/qwen-code/pull/23616))\n- Managed drafts preserve worktree is",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.36.1",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1530351934,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1-preview.0",
+      "title": "QwenLM/qwen-code: Release v0.36.1-preview.0",
+      "published_at": "2027-01-02T07:36:22+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.36.1-preview.0 -->\n\n## What's Changed\n* fix(web-shell): scope workspace tools explicitly in Managed sessions by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/23616\n* fix(ci): include hidden staging direct",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.36.1-preview.0 -->\n\n## What's Changed\n* fix(web-shell): scope workspace tools explicitly in Managed sessions by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/23616\n* fix(ci): include hidden staging direct",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.36.1-preview.0",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 654683946,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.68",
+      "title": "QwenLM/qwen-code: SDK TypeScript Release v0.1.68",
+      "published_at": "2027-01-02T05:07:20+00:00",
+      "original_language": "en",
+      "summary_en": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.36.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.36.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "summary_zh": "## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.36.1\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK release bundles CLI version: 0.36.0\n\nSource: CLI built from source (same branch/ref as SDK)\n\n---\n\n## Bundled CLI Version\n\nThis SDK relea",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: SDK TypeScript Release v0.1.68",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 1614293011,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0-nightly.20270101.bcaf7986",
+      "title": "QwenLM/qwen-code: Release v0.36.0-nightly.20270101.bcaf7986",
+      "published_at": "2027-01-02T00:05:09+00:00",
+      "original_language": "en",
+      "summary_en": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.36.0-nightly.20270101.bcaf7986 -->\n\n## What's Changed\n* fix(web-shell): scope workspace tools explicitly in Managed sessions by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/23616\n* fix(ci): include hidde",
+      "summary_zh": "<!-- Release notes generated using configuration in .github/release.yml at release/v0.36.0-nightly.20270101.bcaf7986 -->\n\n## What's Changed\n* fix(web-shell): scope workspace tools explicitly in Managed sessions by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/23616\n* fix(ci): include hidde",
+      "source": "qwen_github",
+      "title_en": "QwenLM/qwen-code: Release v0.36.0-nightly.20270101.bcaf7986",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    },
+    {
+      "id": 3048264890,
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.10.0-canary.20270102022320-fb9d7e3",
+      "title": "MoonshotAI/kimi-code: Kimi Code Desktop 1.10.0-canary.20270102022320-fb9d7e3",
+      "published_at": "2027-01-02T02:39:55+00:00",
+      "original_language": "en",
+      "summary_en": "目标版本：1.10.0；来源：main @ fb9d7e33f5c6e99e42efe91226c3baefe047495a。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.10.0-canary.20270102022320-fb9d7e3/Windows-Bash-Sources.tar)",
+      "summary_zh": "目标版本：1.10.0；来源：main @ fb9d7e33f5c6e99e42efe91226c3baefe047495a。CDN 需手动发布。[Windows Bash 源码](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.10.0-canary.20270102022320-fb9d7e3/Windows-Bash-Sources.tar)",
+      "source": "moonshot_github",
+      "title_en": "MoonshotAI/kimi-code: Kimi Code Desktop 1.10.0-canary.20270102022320-fb9d7e3",
+      "title_zh": "",
+      "theme": "release",
+      "categories_en": [
+        "Release"
+      ],
+      "categories_zh": [
+        "发布"
+      ]
+    }
+  ]
+}
